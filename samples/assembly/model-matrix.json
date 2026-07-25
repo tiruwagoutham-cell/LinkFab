@@ -1,0 +1,274 @@
+{
+  "schema": "linkfab-assembly-model-matrix.v1",
+  "provenance": "USER_PROVIDED_WORKBOOK",
+  "sourceWorkbook": {
+    "packageRelativePath": "装配体/型号表.xlsx",
+    "checksum": "sha256:18bc9f4f082842d7de81caa2920e02c4daf280a996a90d8dd3b568872b4320ba",
+    "sheet": "Sheet1",
+    "range": "A1:C33"
+  },
+  "unit": "mm",
+  "parameterCodes": [
+    "L",
+    "W",
+    "H"
+  ],
+  "models": [
+    {
+      "caseId": "desk-row-002",
+      "input": {
+        "L": 100,
+        "W": 50,
+        "H": 50
+      }
+    },
+    {
+      "caseId": "desk-row-003",
+      "input": {
+        "L": 200,
+        "W": 100,
+        "H": 100
+      }
+    },
+    {
+      "caseId": "desk-row-004",
+      "input": {
+        "L": 300,
+        "W": 150,
+        "H": 150
+      }
+    },
+    {
+      "caseId": "desk-row-005",
+      "input": {
+        "L": 400,
+        "W": 200,
+        "H": 200
+      }
+    },
+    {
+      "caseId": "desk-row-006",
+      "input": {
+        "L": 500,
+        "W": 250,
+        "H": 250
+      }
+    },
+    {
+      "caseId": "desk-row-007",
+      "input": {
+        "L": 600,
+        "W": 300,
+        "H": 300
+      }
+    },
+    {
+      "caseId": "desk-row-008",
+      "input": {
+        "L": 700,
+        "W": 350,
+        "H": 350
+      }
+    },
+    {
+      "caseId": "desk-row-009",
+      "input": {
+        "L": 800,
+        "W": 400,
+        "H": 400
+      }
+    },
+    {
+      "caseId": "desk-row-010",
+      "input": {
+        "L": 900,
+        "W": 450,
+        "H": 450
+      }
+    },
+    {
+      "caseId": "desk-row-011",
+      "input": {
+        "L": 1000,
+        "W": 500,
+        "H": 500
+      }
+    },
+    {
+      "caseId": "desk-row-012",
+      "input": {
+        "L": 1100,
+        "W": 550,
+        "H": 550
+      }
+    },
+    {
+      "caseId": "desk-row-013",
+      "input": {
+        "L": 1200,
+        "W": 600,
+        "H": 600
+      }
+    },
+    {
+      "caseId": "desk-row-014",
+      "input": {
+        "L": 1300,
+        "W": 650,
+        "H": 650
+      }
+    },
+    {
+      "caseId": "desk-row-015",
+      "input": {
+        "L": 1400,
+        "W": 700,
+        "H": 700
+      }
+    },
+    {
+      "caseId": "desk-row-016",
+      "input": {
+        "L": 1500,
+        "W": 750,
+        "H": 750
+      }
+    },
+    {
+      "caseId": "desk-row-017",
+      "input": {
+        "L": 1600,
+        "W": 800,
+        "H": 800
+      }
+    },
+    {
+      "caseId": "desk-row-018",
+      "input": {
+        "L": 1700,
+        "W": 850,
+        "H": 850
+      }
+    },
+    {
+      "caseId": "desk-row-019",
+      "input": {
+        "L": 1800,
+        "W": 900,
+        "H": 900
+      }
+    },
+    {
+      "caseId": "desk-row-020",
+      "input": {
+        "L": 1900,
+        "W": 950,
+        "H": 950
+      }
+    },
+    {
+      "caseId": "desk-row-021",
+      "input": {
+        "L": 2000,
+        "W": 1000,
+        "H": 1000
+      }
+    },
+    {
+      "caseId": "desk-row-022",
+      "input": {
+        "L": 2100,
+        "W": 1050,
+        "H": 1050
+      }
+    },
+    {
+      "caseId": "desk-row-023",
+      "input": {
+        "L": 2200,
+        "W": 1100,
+        "H": 1100
+      }
+    },
+    {
+      "caseId": "desk-row-024",
+      "input": {
+        "L": 2300,
+        "W": 1150,
+        "H": 1150
+      }
+    },
+    {
+      "caseId": "desk-row-025",
+      "input": {
+        "L": 2400,
+        "W": 1200,
+        "H": 1200
+      }
+    },
+    {
+      "caseId": "desk-row-026",
+      "input": {
+        "L": 2500,
+        "W": 1250,
+        "H": 1250
+      }
+    },
+    {
+      "caseId": "desk-row-027",
+      "input": {
+        "L": 2600,
+        "W": 1300,
+        "H": 1300
+      }
+    },
+    {
+      "caseId": "desk-row-028",
+      "input": {
+        "L": 2700,
+        "W": 1350,
+        "H": 1350
+      }
+    },
+    {
+      "caseId": "desk-row-029",
+      "input": {
+        "L": 2800,
+        "W": 1400,
+        "H": 1400
+      }
+    },
+    {
+      "caseId": "desk-row-030",
+      "input": {
+        "L": 2900,
+        "W": 1450,
+        "H": 1450
+      }
+    },
+    {
+      "caseId": "desk-row-031",
+      "input": {
+        "L": 3000,
+        "W": 1500,
+        "H": 1500
+      }
+    },
+    {
+      "caseId": "desk-row-032",
+      "input": {
+        "L": 3100,
+        "W": 1550,
+        "H": 1550
+      }
+    },
+    {
+      "caseId": "desk-row-033",
+      "input": {
+        "L": 3200,
+        "W": 1600,
+        "H": 1600
+      }
+    }
+  ]
+}

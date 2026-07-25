@@ -1,0 +1,159 @@
+{
+  "schema": "linkfab-sw-assembly-discovery-mismatch.v1",
+  "workPackage": "LF-P0-007",
+  "runId": "desk-discovery-001",
+  "startedAt": "2026-07-25T07:06:15.5442399+00:00",
+  "completedAt": "2026-07-25T07:06:29.8171182+00:00",
+  "status": "FAILED_EXPECTATION_MISMATCH",
+  "solidWorksRevision": "33.5.0",
+  "documentType": "ASSEMBLY",
+  "rootConfiguration": "默认",
+  "openError": 0,
+  "openWarning": 0,
+  "sourceAndWorkingCopyChecksumsMatched": true,
+  "expectedComponentCount": 9,
+  "actualComponentCount": 10,
+  "sharedSourceCount": 4,
+  "mismatches": [
+    "COMPONENT_UNEXPECTED:desk-1/short-3"
+  ],
+  "actualComponents": [
+    {
+      "instancePath": "desk-1/leg-1",
+      "sourceRelativePath": "leg.SLDPRT",
+      "referencedConfiguration": "默认",
+      "suppressionState": "RESOLVED",
+      "isLightweight": false,
+      "isVirtual": false
+    },
+    {
+      "instancePath": "desk-1/leg-2",
+      "sourceRelativePath": "leg.SLDPRT",
+      "referencedConfiguration": "默认",
+      "suppressionState": "RESOLVED",
+      "isLightweight": false,
+      "isVirtual": false
+    },
+    {
+      "instancePath": "desk-1/leg-3",
+      "sourceRelativePath": "leg.SLDPRT",
+      "referencedConfiguration": "默认",
+      "suppressionState": "RESOLVED",
+      "isLightweight": false,
+      "isVirtual": false
+    },
+    {
+      "instancePath": "desk-1/leg-4",
+      "sourceRelativePath": "leg.SLDPRT",
+      "referencedConfiguration": "默认",
+      "suppressionState": "RESOLVED",
+      "isLightweight": false,
+      "isVirtual": false
+    },
+    {
+      "instancePath": "desk-1/long-1",
+      "sourceRelativePath": "long.SLDPRT",
+      "referencedConfiguration": "默认",
+      "suppressionState": "RESOLVED",
+      "isLightweight": false,
+      "isVirtual": false
+    },
+    {
+      "instancePath": "desk-1/long-2",
+      "sourceRelativePath": "long.SLDPRT",
+      "referencedConfiguration": "默认",
+      "suppressionState": "RESOLVED",
+      "isLightweight": false,
+      "isVirtual": false
+    },
+    {
+      "instancePath": "desk-1/short-1",
+      "sourceRelativePath": "short.SLDPRT",
+      "referencedConfiguration": "默认",
+      "suppressionState": "RESOLVED",
+      "isLightweight": false,
+      "isVirtual": false
+    },
+    {
+      "instancePath": "desk-1/short-2",
+      "sourceRelativePath": "short.SLDPRT",
+      "referencedConfiguration": "默认",
+      "suppressionState": "RESOLVED",
+      "isLightweight": false,
+      "isVirtual": false
+    },
+    {
+      "instancePath": "desk-1/short-3",
+      "sourceRelativePath": "short.SLDPRT",
+      "referencedConfiguration": "默认",
+      "suppressionState": "RESOLVED",
+      "isLightweight": false,
+      "isVirtual": false
+    },
+    {
+      "instancePath": "desk-1/wood-1",
+      "sourceRelativePath": "wood.SLDPRT",
+      "referencedConfiguration": "默认",
+      "suppressionState": "RESOLVED",
+      "isLightweight": false,
+      "isVirtual": false
+    }
+  ],
+  "sharedSources": [
+    {
+      "sourceRelativePath": "leg.SLDPRT",
+      "referencedConfiguration": "默认",
+      "instanceCount": 4,
+      "equationCount": 0
+    },
+    {
+      "sourceRelativePath": "long.SLDPRT",
+      "referencedConfiguration": "默认",
+      "instanceCount": 2,
+      "equationCount": 0
+    },
+    {
+      "sourceRelativePath": "short.SLDPRT",
+      "referencedConfiguration": "默认",
+      "instanceCount": 3,
+      "equationCount": 0
+    },
+    {
+      "sourceRelativePath": "wood.SLDPRT",
+      "referencedConfiguration": "默认",
+      "instanceCount": 1,
+      "equationCount": 4
+    }
+  ],
+  "rootBindingCandidates": [
+    {
+      "parameterCode": "L",
+      "equationIndex": 0,
+      "equationName": "\"L\"",
+      "isGlobalVariable": true,
+      "value": 600
+    },
+    {
+      "parameterCode": "W",
+      "equationIndex": 1,
+      "equationName": "\"W\"",
+      "isGlobalVariable": true,
+      "value": 300
+    },
+    {
+      "parameterCode": "H",
+      "equationIndex": 2,
+      "equationName": "\"H\"",
+      "isGlobalVariable": true,
+      "value": 300
+    }
+  ],
+  "solidWorksExitedAfterRun": true,
+  "nextAction": "BUSINESS_CONFIRMATION_REQUIRED",
+  "businessResolution": {
+    "status": "CONFIRMED_AS_DESIGN_INTENT",
+    "confirmedComponentCount": 10,
+    "confirmedShortInstanceCount": 3,
+    "confirmedAt": "2026-07-25T15:24:50+08:00"
+  }
+}

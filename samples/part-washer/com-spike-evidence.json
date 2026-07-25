@@ -1,0 +1,160 @@
+{
+  "schema": "linkfab-sw-part-spike-evidence.v1",
+  "workPackage": "LF-P0-005",
+  "status": "PASSED",
+  "completedAt": "2026-07-25T05:17:40.597Z",
+  "environment": {
+    "machine": "RAINKO",
+    "operatingSystem": "Microsoft Windows NT 10.0.26200.0",
+    "solidWorksVersion": "33.5.0.0053",
+    "solidWorksRevision": "33.5.0",
+    "runnerArchitecture": "win-x64",
+    "apartmentState": "STA"
+  },
+  "sourceChecksum": "sha256:f996e98c9be8d9727af70a98ece921815bf10d2ec77c6e6e2e5872cfd81b27d6",
+  "configuration": "默认",
+  "representativeSelection": "FIRST_MIDDLE_LAST",
+  "attemptsPerCase": 2,
+  "artifactRetention": "LOCAL_IGNORED_WORKSPACE",
+  "localEvidenceRoot": "work/lf-p0-005/spike-auto-003",
+  "cases": [
+    {
+      "caseId": "washer-row-002",
+      "expectedModelName": "W-OD10-ID5-T5",
+      "status": "CONSISTENT",
+      "normalizedStepDataSha256": "sha256:5d4c585bd01a831d4a9985bf4524c6fb97f50729bd4a84fbb8b88392f70e59dd",
+      "attempts": [
+        {
+          "attempt": 1,
+          "runId": "washer-row-002-attempt-001",
+          "status": "SUCCEEDED",
+          "rebuildStatus": "PASSED",
+          "readbacks": {
+            "INNER_DIAMETER": 5,
+            "OUTER_DIAMETER": 10,
+            "THICKNESS": 5
+          },
+          "step": {
+            "fileName": "W-OD10-ID5-T5.step",
+            "sizeBytes": 17098,
+            "sha256": "sha256:3afc1ceecc82912a7a831522a96b4154e0c51480cab8192bd7142f9606ec9b42",
+            "dataSha256": "sha256:5d4c585bd01a831d4a9985bf4524c6fb97f50729bd4a84fbb8b88392f70e59dd",
+            "saveError": 0,
+            "saveWarning": 0
+          }
+        },
+        {
+          "attempt": 2,
+          "runId": "washer-row-002-attempt-002",
+          "status": "SUCCEEDED",
+          "rebuildStatus": "PASSED",
+          "readbacks": {
+            "INNER_DIAMETER": 5,
+            "OUTER_DIAMETER": 10,
+            "THICKNESS": 5
+          },
+          "step": {
+            "fileName": "W-OD10-ID5-T5.step",
+            "sizeBytes": 17089,
+            "sha256": "sha256:00b5dc828e03f4a97b42b17be8d260d5af9308163b36abe562d7606b08e3a952",
+            "dataSha256": "sha256:5d4c585bd01a831d4a9985bf4524c6fb97f50729bd4a84fbb8b88392f70e59dd",
+            "saveError": 0,
+            "saveWarning": 0
+          }
+        }
+      ]
+    },
+    {
+      "caseId": "washer-row-016",
+      "expectedModelName": "W-OD80-ID75-T75",
+      "status": "CONSISTENT",
+      "normalizedStepDataSha256": "sha256:dfd3bf5ece889e97961f2ac2ffc5018b242d551d479771f6341098a6da808022",
+      "attempts": [
+        {
+          "attempt": 1,
+          "runId": "washer-row-016-attempt-001",
+          "status": "SUCCEEDED",
+          "rebuildStatus": "PASSED",
+          "readbacks": {
+            "INNER_DIAMETER": 75,
+            "OUTER_DIAMETER": 80,
+            "THICKNESS": 75
+          },
+          "step": {
+            "fileName": "W-OD80-ID75-T75.step",
+            "sizeBytes": 17097,
+            "sha256": "sha256:313d1e227b4c70565bff4bea1443e20cde2db3c3462e010eac08ce246ac96fef",
+            "dataSha256": "sha256:dfd3bf5ece889e97961f2ac2ffc5018b242d551d479771f6341098a6da808022",
+            "saveError": 0,
+            "saveWarning": 0
+          }
+        },
+        {
+          "attempt": 2,
+          "runId": "washer-row-016-attempt-002",
+          "status": "SUCCEEDED",
+          "rebuildStatus": "PASSED",
+          "readbacks": {
+            "INNER_DIAMETER": 75,
+            "OUTER_DIAMETER": 80,
+            "THICKNESS": 75
+          },
+          "step": {
+            "fileName": "W-OD80-ID75-T75.step",
+            "sizeBytes": 17094,
+            "sha256": "sha256:d7f500a804fb61abc07ba195e02f27fa7fb6d9bd9575a33716f37890192e18d1",
+            "dataSha256": "sha256:dfd3bf5ece889e97961f2ac2ffc5018b242d551d479771f6341098a6da808022",
+            "saveError": 0,
+            "saveWarning": 0
+          }
+        }
+      ]
+    },
+    {
+      "caseId": "washer-row-030",
+      "expectedModelName": "W-OD150-ID145-T145",
+      "status": "CONSISTENT",
+      "normalizedStepDataSha256": "sha256:b6cbd2e75a76c7f64d4fadc6a77efd6008a68b991d98f52e2f5037957e5e7fb7",
+      "attempts": [
+        {
+          "attempt": 1,
+          "runId": "washer-row-030-attempt-001",
+          "status": "SUCCEEDED",
+          "rebuildStatus": "PASSED",
+          "readbacks": {
+            "INNER_DIAMETER": 145,
+            "OUTER_DIAMETER": 150,
+            "THICKNESS": 145
+          },
+          "step": {
+            "fileName": "W-OD150-ID145-T145.step",
+            "sizeBytes": 17118,
+            "sha256": "sha256:1e576883fc1a6a5efaad8475c6fa0de48fc1e7b06fb66fa9b18f3f9b9d0c2b7d",
+            "dataSha256": "sha256:b6cbd2e75a76c7f64d4fadc6a77efd6008a68b991d98f52e2f5037957e5e7fb7",
+            "saveError": 0,
+            "saveWarning": 0
+          }
+        },
+        {
+          "attempt": 2,
+          "runId": "washer-row-030-attempt-002",
+          "status": "SUCCEEDED",
+          "rebuildStatus": "PASSED",
+          "readbacks": {
+            "INNER_DIAMETER": 145,
+            "OUTER_DIAMETER": 150,
+            "THICKNESS": 145
+          },
+          "step": {
+            "fileName": "W-OD150-ID145-T145.step",
+            "sizeBytes": 17105,
+            "sha256": "sha256:908aacee6e1800cb8812ecb720f940f837649e94ba57dcf7850798753731c2ce",
+            "dataSha256": "sha256:b6cbd2e75a76c7f64d4fadc6a77efd6008a68b991d98f52e2f5037957e5e7fb7",
+            "saveError": 0,
+            "saveWarning": 0
+          }
+        }
+      ]
+    }
+  ]
+}

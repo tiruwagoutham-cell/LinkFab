@@ -1,0 +1,25 @@
+{
+  "schema": "linkfab-assembly-dependency-audit.v1",
+  "workPackage": "LF-P0-006",
+  "acceptancePackageId": "desk-assembly-acceptance-001",
+  "auditedAt": "2026-07-25T15:24:50+08:00",
+  "auditMode": "FILESYSTEM_AGAINST_EXPECTED_MANIFEST",
+  "packageRoot": "装配体",
+  "rootAssembly": "desk.SLDASM",
+  "packagedFileCount": 6,
+  "packagedCadFileCount": 5,
+  "expectedDependencyCount": 4,
+  "componentInstanceCount": 10,
+  "sharedSourceCount": 4,
+  "checksumsVerified": true,
+  "missingDependencies": [],
+  "unexpectedCadFiles": [],
+  "errors": [],
+  "blockers": [],
+  "readyForComSpike": true,
+  "scopeBoundary": {
+    "internalReferenceDiscovery": "DEFERRED_TO_LF-P0-007",
+    "solidWorksStarted": false,
+    "comAutomationUsed": false
+  }
+}

@@ -1,0 +1,403 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.linkfab.local/samples/assembly/acceptance-package.v1.schema.json",
+  "title": "LinkFab assembly acceptance package v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "packageId",
+    "workPackage",
+    "provenance",
+    "source",
+    "files",
+    "parameterMatrix",
+    "assemblyExpectation",
+    "missingReferencePolicy",
+    "businessApproval"
+  ],
+  "properties": {
+    "schema": {
+      "const": "linkfab-assembly-acceptance.v1"
+    },
+    "packageId": {
+      "$ref": "#/$defs/resourceId"
+    },
+    "workPackage": {
+      "const": "LF-P0-006"
+    },
+    "provenance": {
+      "const": "USER_PROVIDED_PACK_AND_GO"
+    },
+    "source": {
+      "$ref": "#/$defs/source"
+    },
+    "files": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "$ref": "#/$defs/file"
+      }
+    },
+    "parameterMatrix": {
+      "$ref": "#/$defs/parameterMatrix"
+    },
+    "assemblyExpectation": {
+      "$ref": "#/$defs/assemblyExpectation"
+    },
+    "missingReferencePolicy": {
+      "$ref": "#/$defs/missingReferencePolicy"
+    },
+    "businessApproval": {
+      "$ref": "#/$defs/businessApproval"
+    }
+  },
+  "$defs": {
+    "resourceId": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 128,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]+$"
+    },
+    "relativePath": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^sha256:[a-f0-9]{64}$"
+    },
+    "configuration": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 255
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "packageRelativePath",
+        "rootAssemblyRelativePath",
+        "modelMatrixRelativePath",
+        "solidWorksVersion"
+      ],
+      "properties": {
+        "packageRelativePath": {
+          "$ref": "#/$defs/relativePath"
+        },
+        "rootAssemblyRelativePath": {
+          "type": "string",
+          "pattern": "^[^\\\\/:*?\"<>|]+\\.[Ss][Ll][Dd][Aa][Ss][Mm]$"
+        },
+        "modelMatrixRelativePath": {
+          "type": "string",
+          "pattern": "^[^\\\\/:*?\"<>|]+\\.[Xx][Ll][Ss][Xx]$"
+        },
+        "solidWorksVersion": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128
+        }
+      }
+    },
+    "file": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "relativePath",
+        "documentType",
+        "sizeBytes",
+        "checksum"
+      ],
+      "properties": {
+        "relativePath": {
+          "$ref": "#/$defs/relativePath"
+        },
+        "documentType": {
+          "type": "string",
+          "enum": [
+            "ASSEMBLY",
+            "PART",
+            "MODEL_MATRIX"
+          ]
+        },
+        "sizeBytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "checksum": {
+          "$ref": "#/$defs/sha256"
+        }
+      }
+    },
+    "parameterMatrix": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "unit",
+        "sourceSheet",
+        "sourceRange",
+        "parameterCodes",
+        "modelCount"
+      ],
+      "properties": {
+        "unit": {
+          "const": "mm"
+        },
+        "sourceSheet": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 255
+        },
+        "sourceRange": {
+          "type": "string",
+          "pattern": "^[A-Z]+[1-9][0-9]*:[A-Z]+[1-9][0-9]*$"
+        },
+        "parameterCodes": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Z][A-Z0-9_]*$"
+          }
+        },
+        "modelCount": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "assemblyExpectation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "root",
+        "expectedInstanceCount",
+        "components",
+        "sharedSources"
+      ],
+      "properties": {
+        "root": {
+          "$ref": "#/$defs/rootInstance"
+        },
+        "expectedInstanceCount": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "components": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/component"
+          }
+        },
+        "sharedSources": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/sharedSource"
+          }
+        }
+      }
+    },
+    "rootInstance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "instancePath",
+        "displayName",
+        "sourceRelativePath",
+        "referencedConfiguration"
+      ],
+      "properties": {
+        "instancePath": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1024
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 255
+        },
+        "sourceRelativePath": {
+          "$ref": "#/$defs/relativePath"
+        },
+        "referencedConfiguration": {
+          "$ref": "#/$defs/configuration"
+        }
+      }
+    },
+    "component": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "instancePath",
+        "displayName",
+        "documentType",
+        "referencedConfiguration",
+        "suppressionState",
+        "isLightweight",
+        "isVirtual",
+        "sharedSourceIdentity"
+      ],
+      "properties": {
+        "instancePath": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 2048
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 255
+        },
+        "documentType": {
+          "type": "string",
+          "enum": [
+            "ASSEMBLY",
+            "PART"
+          ]
+        },
+        "referencedConfiguration": {
+          "$ref": "#/$defs/configuration"
+        },
+        "suppressionState": {
+          "type": "string",
+          "enum": [
+            "RESOLVED",
+            "LIGHTWEIGHT",
+            "SUPPRESSED"
+          ]
+        },
+        "isLightweight": {
+          "type": "boolean"
+        },
+        "isVirtual": {
+          "type": "boolean"
+        },
+        "sharedSourceIdentity": {
+          "$ref": "#/$defs/sharedSourceIdentity"
+        }
+      }
+    },
+    "sharedSourceIdentity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sourceRelativePath",
+        "referencedConfiguration"
+      ],
+      "properties": {
+        "sourceRelativePath": {
+          "$ref": "#/$defs/relativePath"
+        },
+        "referencedConfiguration": {
+          "$ref": "#/$defs/configuration"
+        }
+      }
+    },
+    "sharedSource": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sourceRelativePath",
+        "referencedConfiguration",
+        "expectedInstanceCount"
+      ],
+      "properties": {
+        "sourceRelativePath": {
+          "$ref": "#/$defs/relativePath"
+        },
+        "referencedConfiguration": {
+          "$ref": "#/$defs/configuration"
+        },
+        "expectedInstanceCount": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "missingReferencePolicy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "errorCode",
+        "blocksComSpike"
+      ],
+      "properties": {
+        "errorCode": {
+          "const": "ASSEMBLY_DEPENDENCY_MISSING"
+        },
+        "blocksComSpike": {
+          "const": true
+        }
+      }
+    },
+    "businessApproval": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "approvedBy",
+        "approvedAt"
+      ],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "NOT_REVIEWED",
+            "APPROVED",
+            "REJECTED"
+          ]
+        },
+        "approvedBy": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1,
+          "maxLength": 255
+        },
+        "approvedAt": {
+          "oneOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "APPROVED"
+              }
+            },
+            "required": [
+              "status"
+            ]
+          },
+          "then": {
+            "properties": {
+              "approvedBy": {
+                "type": "string"
+              },
+              "approvedAt": {
+                "type": "string",
+                "format": "date-time"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

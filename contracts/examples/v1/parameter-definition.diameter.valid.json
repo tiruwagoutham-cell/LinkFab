@@ -1,0 +1,20 @@
+{
+  "schema": "parameter-definition.v1",
+  "tenantId": "tenant-001",
+  "parameterDefinitionId": "washer-inner-diameter",
+  "productRevisionId": "washer-product-rev-001",
+  "code": "INNER_DIAMETER",
+  "displayName": "内径",
+  "dataType": "NUMBER",
+  "unitType": "LENGTH",
+  "unit": "mm",
+  "customerVisible": true,
+  "customerEditable": true,
+  "required": true,
+  "displayOrder": 10,
+  "numericRange": {
+    "minimum": 3,
+    "maximum": 50,
+    "step": 0.5
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "schema": "generation-job.v1",
+  "jobId": "job-part-001",
+  "tenantId": "tenant-001",
+  "requestedByUserId": "user-001",
+  "taskSnapshotId": "snapshot-part-001",
+  "productRevisionId": "washer-product-rev-001",
+  "ruleRevisionId": "washer-rule-rev-001",
+  "cadBindingRevisionId": "washer-binding-rev-001",
+  "parameterFingerprint": "sha256:1111111111111111111111111111111111111111111111111111111111111111",
+  "visibility": "PRIVATE",
+  "model": {
+    "modelTemplateRevisionId": "washer-template-rev-001",
+    "documentType": "PART",
+    "sourceChecksum": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "rootConfiguration": "Default",
+    "resolvedModelName": "W-10-20-1"
+  },
+  "resolvedParameters": [
+    {
+      "parameterId": "washer-inner-diameter",
+      "value": 10,
+      "unit": "mm",
+      "source": "CUSTOMER_INPUT"
+    },
+    {
+      "parameterId": "washer-outer-diameter",
+      "value": 20,
+      "unit": "mm",
+      "source": "STANDARD_CONFIGURATION"
+    },
+    {
+      "parameterId": "washer-thickness",
+      "value": 1,
+      "unit": "mm",
+      "source": "RULE_DERIVED"
+    }
+  ],
+  "commands": [
+    {
+      "commandId": "cmd-part-inner-diameter",
+      "type": "SET_EQUATION",
+      "target": {
+        "targetKind": "ROOT_DOCUMENT",
+        "fieldKind": "EQUATION",
+        "configuration": "Default",
+        "equationName": "D_INNER"
+      },
+      "value": 10,
+      "unit": "mm"
+    },
+    {
+      "commandId": "cmd-part-rebuild",
+      "type": "REBUILD",
+      "target": {
+        "targetKind": "ROOT_DOCUMENT",
+        "configuration": "Default"
+      }
+    },
+    {
+      "commandId": "cmd-part-step",
+      "type": "EXPORT_STEP",
+      "target": {
+        "targetKind": "ROOT_DOCUMENT",
+        "configuration": "Default"
+      },
+      "outputFileName": "W-10-20-1.step"
+    },
+    {
+      "commandId": "cmd-part-preview",
+      "type": "EXPORT_PREVIEW",
+      "target": {
+        "targetKind": "ROOT_DOCUMENT",
+        "configuration": "Default"
+      },
+      "outputFileName": "W-10-20-1.glb"
+    }
+  ],
+  "requestedArtifacts": [
+    {
+      "type": "STEP",
+      "required": true
+    },
+    {
+      "type": "GLB",
+      "required": true
+    },
+    {
+      "type": "RECEIPT_JSON",
+      "required": true
+    }
+  ],
+  "stage": "QUEUED",
+  "status": "QUEUED",
+  "attempt": 1,
+  "createdAt": "2026-07-25T02:30:00Z"
+}

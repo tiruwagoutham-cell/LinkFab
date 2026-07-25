@@ -1,0 +1,23 @@
+{
+  "schema": "cad-binding-revision.v1",
+  "tenantId": "tenant-001",
+  "cadBindingRevisionId": "washer-binding-rev-001",
+  "productRevisionId": "washer-product-rev-001",
+  "modelTemplateRevisionId": "washer-template-rev-001",
+  "status": "VALIDATED",
+  "bindings": [
+    {
+      "bindingId": "binding-inner-diameter",
+      "parameterId": "washer-inner-diameter",
+      "commandType": "SET_EQUATION",
+      "target": {
+        "targetKind": "ROOT_DOCUMENT",
+        "fieldKind": "EQUATION",
+        "configuration": "Default",
+        "equationName": "D_INNER"
+      },
+      "unit": "mm"
+    }
+  ],
+  "createdAt": "2026-07-25T02:30:00Z"
+}

@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+    <SolidWorksInteropDir Condition="'$(SolidWorksInteropDir)' == ''">D:\Program Files\SW2025\SOLIDWORKS\api\redist</SolidWorksInteropDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\packages\contracts\LinkFab.Contracts\LinkFab.Contracts.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="SolidWorks.Interop.sldworks">
+      <HintPath>$(SolidWorksInteropDir)\SolidWorks.Interop.sldworks.dll</HintPath>
+      <EmbedInteropTypes>false</EmbedInteropTypes>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="SolidWorks.Interop.swconst">
+      <HintPath>$(SolidWorksInteropDir)\SolidWorks.Interop.swconst.dll</HintPath>
+      <EmbedInteropTypes>false</EmbedInteropTypes>
+      <Private>true</Private>
+    </Reference>
+  </ItemGroup>
+  <Target Name="CheckSolidWorksInterop" BeforeTargets="ResolveReferences">
+    <Error
+      Condition="!Exists('$(SolidWorksInteropDir)\SolidWorks.Interop.sldworks.dll')"
+      Text="SolidWorks interop not found. Set SolidWorksInteropDir to the SolidWorks API redist directory." />
+    <Error
+      Condition="!Exists('$(SolidWorksInteropDir)\SolidWorks.Interop.swconst.dll')"
+      Text="SolidWorks constants interop not found. Set SolidWorksInteropDir to the SolidWorks API redist directory." />
+  </Target>
+</Project>

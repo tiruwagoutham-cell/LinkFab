@@ -1,0 +1,105 @@
+{
+  "schema": "worker-receipt.v1",
+  "receiptId": "receipt-assembly-001",
+  "jobId": "job-assembly-001",
+  "tenantId": "tenant-001",
+  "productRevisionId": "washer-assembly-product-rev-001",
+  "taskSnapshotId": "snapshot-assembly-001",
+  "status": "SUCCEEDED",
+  "finalStage": "COMPLETE",
+  "resolvedModelName": "WA-10-20-1",
+  "environment": {
+    "workerVersion": "0.1.0",
+    "solidWorksVersion": "33.5.0.0053",
+    "converterVersion": "1.0.0",
+    "runnerArchitecture": "win-x64"
+  },
+  "source": {
+    "modelTemplateRevisionId": "washer-assembly-template-rev-001",
+    "sourceChecksum": "sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "dependencyPackageChecksum": "sha256:4444444444444444444444444444444444444444444444444444444444444444",
+    "parameterFingerprint": "sha256:2222222222222222222222222222222222222222222222222222222222222222"
+  },
+  "resolvedDocument": {
+    "documentType": "ASSEMBLY",
+    "configuration": "Default",
+    "components": [
+      {
+        "instancePath": "washer-assembly-1/fixture-1/washer-1",
+        "displayName": "washer-1",
+        "documentType": "PART",
+        "referencedConfiguration": "Default",
+        "suppressionState": "RESOLVED",
+        "isLightweight": false,
+        "isVirtual": false,
+        "sharedSourceIdentity": {
+          "sourceRelativePath": "parts/washer.SLDPRT",
+          "referencedConfiguration": "Default"
+        }
+      },
+      {
+        "instancePath": "washer-assembly-1/fixture-1/washer-2",
+        "displayName": "washer-2",
+        "documentType": "PART",
+        "referencedConfiguration": "Default",
+        "suppressionState": "LIGHTWEIGHT",
+        "isLightweight": true,
+        "isVirtual": false,
+        "sharedSourceIdentity": {
+          "sourceRelativePath": "parts/washer.SLDPRT",
+          "referencedConfiguration": "Default"
+        }
+      }
+    ]
+  },
+  "writes": [
+    {
+      "commandId": "cmd-assembly-inner-diameter",
+      "target": {
+        "targetKind": "SHARED_COMPONENT_MODEL",
+        "fieldKind": "EQUATION",
+        "sourceIdentity": {
+          "sourceRelativePath": "parts/washer.SLDPRT",
+          "referencedConfiguration": "Default"
+        },
+        "equationName": "D_INNER"
+      },
+      "requestedValue": 10,
+      "readbackValue": 10,
+      "unit": "mm",
+      "status": "APPLIED"
+    }
+  ],
+  "rebuild": {
+    "status": "PASSED",
+    "warnings": [],
+    "errors": []
+  },
+  "artifacts": [
+    {
+      "schema": "artifact.v1",
+      "artifactId": "artifact-assembly-step-001",
+      "tenantId": "tenant-001",
+      "jobId": "job-assembly-001",
+      "type": "STEP",
+      "visibility": "PRIVATE",
+      "storageObjectKey": "private/jobs/job-assembly-001/WA-10-20-1.step",
+      "mediaType": "model/step",
+      "sizeBytes": 1048576,
+      "checksum": "sha256:5555555555555555555555555555555555555555555555555555555555555555",
+      "validation": {
+        "status": "VALID",
+        "checks": [
+          "non-empty",
+          "step-header"
+        ],
+        "warnings": []
+      },
+      "createdAt": "2026-07-25T02:32:00Z"
+    }
+  ],
+  "warnings": [],
+  "errors": [],
+  "startedAt": "2026-07-25T02:30:00Z",
+  "completedAt": "2026-07-25T02:32:00Z"
+}

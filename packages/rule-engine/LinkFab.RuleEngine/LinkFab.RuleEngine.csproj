@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\..\domain\LinkFab.Domain\LinkFab.Domain.csproj" />
+  </ItemGroup>
+</Project>

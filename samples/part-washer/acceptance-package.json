@@ -1,0 +1,1843 @@
+{
+  "schema": "linkfab-washer-acceptance.v1",
+  "packageId": "washer-acceptance-001",
+  "provenance": "USER_PROVIDED",
+  "source": {
+    "fileName": "washer.SLDPRT",
+    "privateRelativePath": "private/washer.SLDPRT",
+    "checksum": "sha256:f996e98c9be8d9727af70a98ece921815bf10d2ec77c6e6e2e5872cfd81b27d6",
+    "documentType": "PART",
+    "configurationStatus": "CONFIRMED",
+    "configuration": "默认",
+    "solidWorksVersion": "33.5.0.0053"
+  },
+  "parameters": [
+    {
+      "parameterCode": "INNER_DIAMETER",
+      "parameterId": "washer-inner-diameter",
+      "unit": "mm",
+      "readbackTolerance": 0.001,
+      "binding": {
+        "targetKind": "ROOT_DOCUMENT",
+        "fieldKind": "EQUATION",
+        "configuration": "默认",
+        "equationName": "\"内径\""
+      }
+    },
+    {
+      "parameterCode": "OUTER_DIAMETER",
+      "parameterId": "washer-outer-diameter",
+      "unit": "mm",
+      "readbackTolerance": 0.001,
+      "binding": {
+        "targetKind": "ROOT_DOCUMENT",
+        "fieldKind": "EQUATION",
+        "configuration": "默认",
+        "equationName": "\"外径\""
+      }
+    },
+    {
+      "parameterCode": "THICKNESS",
+      "parameterId": "washer-thickness",
+      "unit": "mm",
+      "readbackTolerance": 0.001,
+      "binding": {
+        "targetKind": "ROOT_DOCUMENT",
+        "fieldKind": "EQUATION",
+        "configuration": "默认",
+        "equationName": "\"高度\""
+      }
+    }
+  ],
+  "namingRule": {
+    "pattern": "W-OD{OUTER_DIAMETER}-ID{INNER_DIAMETER}-T{THICKNESS}",
+    "trimTrailingZeros": true
+  },
+  "requiredArtifacts": [
+    "STEP",
+    "GLB"
+  ],
+  "standardModels": [
+    {
+      "caseId": "washer-row-002",
+      "caseKind": "BOUNDARY",
+      "expectedModelName": "W-OD10-ID5-T5",
+      "input": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 5,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 10,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 5,
+          "unit": "mm"
+        }
+      ],
+      "expectedReadback": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 5,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 10,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 5,
+          "unit": "mm"
+        }
+      ],
+      "expectedKeyDimensions": [
+        {
+          "dimensionCode": "INNER_DIAMETER",
+          "value": 5,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "OUTER_DIAMETER",
+          "value": 10,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "THICKNESS",
+          "value": 5,
+          "unit": "mm",
+          "tolerance": 0.001
+        }
+      ]
+    },
+    {
+      "caseId": "washer-row-003",
+      "caseKind": "NORMAL",
+      "expectedModelName": "W-OD15-ID5-T10",
+      "input": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 5,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 15,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 10,
+          "unit": "mm"
+        }
+      ],
+      "expectedReadback": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 5,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 15,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 10,
+          "unit": "mm"
+        }
+      ],
+      "expectedKeyDimensions": [
+        {
+          "dimensionCode": "INNER_DIAMETER",
+          "value": 5,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "OUTER_DIAMETER",
+          "value": 15,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "THICKNESS",
+          "value": 10,
+          "unit": "mm",
+          "tolerance": 0.001
+        }
+      ]
+    },
+    {
+      "caseId": "washer-row-004",
+      "caseKind": "NORMAL",
+      "expectedModelName": "W-OD20-ID5-T15",
+      "input": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 5,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 20,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 15,
+          "unit": "mm"
+        }
+      ],
+      "expectedReadback": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 5,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 20,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 15,
+          "unit": "mm"
+        }
+      ],
+      "expectedKeyDimensions": [
+        {
+          "dimensionCode": "INNER_DIAMETER",
+          "value": 5,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "OUTER_DIAMETER",
+          "value": 20,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "THICKNESS",
+          "value": 15,
+          "unit": "mm",
+          "tolerance": 0.001
+        }
+      ]
+    },
+    {
+      "caseId": "washer-row-005",
+      "caseKind": "NORMAL",
+      "expectedModelName": "W-OD25-ID20-T20",
+      "input": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 20,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 25,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 20,
+          "unit": "mm"
+        }
+      ],
+      "expectedReadback": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 20,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 25,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 20,
+          "unit": "mm"
+        }
+      ],
+      "expectedKeyDimensions": [
+        {
+          "dimensionCode": "INNER_DIAMETER",
+          "value": 20,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "OUTER_DIAMETER",
+          "value": 25,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "THICKNESS",
+          "value": 20,
+          "unit": "mm",
+          "tolerance": 0.001
+        }
+      ]
+    },
+    {
+      "caseId": "washer-row-006",
+      "caseKind": "NORMAL",
+      "expectedModelName": "W-OD30-ID25-T25",
+      "input": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 25,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 30,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 25,
+          "unit": "mm"
+        }
+      ],
+      "expectedReadback": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 25,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 30,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 25,
+          "unit": "mm"
+        }
+      ],
+      "expectedKeyDimensions": [
+        {
+          "dimensionCode": "INNER_DIAMETER",
+          "value": 25,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "OUTER_DIAMETER",
+          "value": 30,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "THICKNESS",
+          "value": 25,
+          "unit": "mm",
+          "tolerance": 0.001
+        }
+      ]
+    },
+    {
+      "caseId": "washer-row-007",
+      "caseKind": "NORMAL",
+      "expectedModelName": "W-OD35-ID30-T30",
+      "input": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 30,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 35,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 30,
+          "unit": "mm"
+        }
+      ],
+      "expectedReadback": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 30,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 35,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 30,
+          "unit": "mm"
+        }
+      ],
+      "expectedKeyDimensions": [
+        {
+          "dimensionCode": "INNER_DIAMETER",
+          "value": 30,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "OUTER_DIAMETER",
+          "value": 35,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "THICKNESS",
+          "value": 30,
+          "unit": "mm",
+          "tolerance": 0.001
+        }
+      ]
+    },
+    {
+      "caseId": "washer-row-008",
+      "caseKind": "NORMAL",
+      "expectedModelName": "W-OD40-ID35-T35",
+      "input": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 35,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 40,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 35,
+          "unit": "mm"
+        }
+      ],
+      "expectedReadback": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 35,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 40,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 35,
+          "unit": "mm"
+        }
+      ],
+      "expectedKeyDimensions": [
+        {
+          "dimensionCode": "INNER_DIAMETER",
+          "value": 35,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "OUTER_DIAMETER",
+          "value": 40,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "THICKNESS",
+          "value": 35,
+          "unit": "mm",
+          "tolerance": 0.001
+        }
+      ]
+    },
+    {
+      "caseId": "washer-row-009",
+      "caseKind": "NORMAL",
+      "expectedModelName": "W-OD45-ID40-T40",
+      "input": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 40,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 45,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 40,
+          "unit": "mm"
+        }
+      ],
+      "expectedReadback": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 40,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 45,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 40,
+          "unit": "mm"
+        }
+      ],
+      "expectedKeyDimensions": [
+        {
+          "dimensionCode": "INNER_DIAMETER",
+          "value": 40,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "OUTER_DIAMETER",
+          "value": 45,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "THICKNESS",
+          "value": 40,
+          "unit": "mm",
+          "tolerance": 0.001
+        }
+      ]
+    },
+    {
+      "caseId": "washer-row-010",
+      "caseKind": "NORMAL",
+      "expectedModelName": "W-OD50-ID45-T45",
+      "input": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 45,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 50,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 45,
+          "unit": "mm"
+        }
+      ],
+      "expectedReadback": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 45,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 50,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 45,
+          "unit": "mm"
+        }
+      ],
+      "expectedKeyDimensions": [
+        {
+          "dimensionCode": "INNER_DIAMETER",
+          "value": 45,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "OUTER_DIAMETER",
+          "value": 50,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "THICKNESS",
+          "value": 45,
+          "unit": "mm",
+          "tolerance": 0.001
+        }
+      ]
+    },
+    {
+      "caseId": "washer-row-011",
+      "caseKind": "NORMAL",
+      "expectedModelName": "W-OD55-ID50-T50",
+      "input": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 50,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 55,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 50,
+          "unit": "mm"
+        }
+      ],
+      "expectedReadback": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 50,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 55,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 50,
+          "unit": "mm"
+        }
+      ],
+      "expectedKeyDimensions": [
+        {
+          "dimensionCode": "INNER_DIAMETER",
+          "value": 50,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "OUTER_DIAMETER",
+          "value": 55,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "THICKNESS",
+          "value": 50,
+          "unit": "mm",
+          "tolerance": 0.001
+        }
+      ]
+    },
+    {
+      "caseId": "washer-row-012",
+      "caseKind": "NORMAL",
+      "expectedModelName": "W-OD60-ID55-T55",
+      "input": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 55,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 60,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 55,
+          "unit": "mm"
+        }
+      ],
+      "expectedReadback": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 55,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 60,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 55,
+          "unit": "mm"
+        }
+      ],
+      "expectedKeyDimensions": [
+        {
+          "dimensionCode": "INNER_DIAMETER",
+          "value": 55,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "OUTER_DIAMETER",
+          "value": 60,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "THICKNESS",
+          "value": 55,
+          "unit": "mm",
+          "tolerance": 0.001
+        }
+      ]
+    },
+    {
+      "caseId": "washer-row-013",
+      "caseKind": "NORMAL",
+      "expectedModelName": "W-OD65-ID60-T60",
+      "input": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 60,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 65,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 60,
+          "unit": "mm"
+        }
+      ],
+      "expectedReadback": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 60,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 65,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 60,
+          "unit": "mm"
+        }
+      ],
+      "expectedKeyDimensions": [
+        {
+          "dimensionCode": "INNER_DIAMETER",
+          "value": 60,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "OUTER_DIAMETER",
+          "value": 65,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "THICKNESS",
+          "value": 60,
+          "unit": "mm",
+          "tolerance": 0.001
+        }
+      ]
+    },
+    {
+      "caseId": "washer-row-014",
+      "caseKind": "NORMAL",
+      "expectedModelName": "W-OD70-ID65-T65",
+      "input": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 65,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 70,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 65,
+          "unit": "mm"
+        }
+      ],
+      "expectedReadback": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 65,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 70,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 65,
+          "unit": "mm"
+        }
+      ],
+      "expectedKeyDimensions": [
+        {
+          "dimensionCode": "INNER_DIAMETER",
+          "value": 65,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "OUTER_DIAMETER",
+          "value": 70,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "THICKNESS",
+          "value": 65,
+          "unit": "mm",
+          "tolerance": 0.001
+        }
+      ]
+    },
+    {
+      "caseId": "washer-row-015",
+      "caseKind": "NORMAL",
+      "expectedModelName": "W-OD75-ID70-T70",
+      "input": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 70,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 75,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 70,
+          "unit": "mm"
+        }
+      ],
+      "expectedReadback": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 70,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 75,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 70,
+          "unit": "mm"
+        }
+      ],
+      "expectedKeyDimensions": [
+        {
+          "dimensionCode": "INNER_DIAMETER",
+          "value": 70,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "OUTER_DIAMETER",
+          "value": 75,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "THICKNESS",
+          "value": 70,
+          "unit": "mm",
+          "tolerance": 0.001
+        }
+      ]
+    },
+    {
+      "caseId": "washer-row-016",
+      "caseKind": "NORMAL",
+      "expectedModelName": "W-OD80-ID75-T75",
+      "input": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 75,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 80,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 75,
+          "unit": "mm"
+        }
+      ],
+      "expectedReadback": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 75,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 80,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 75,
+          "unit": "mm"
+        }
+      ],
+      "expectedKeyDimensions": [
+        {
+          "dimensionCode": "INNER_DIAMETER",
+          "value": 75,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "OUTER_DIAMETER",
+          "value": 80,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "THICKNESS",
+          "value": 75,
+          "unit": "mm",
+          "tolerance": 0.001
+        }
+      ]
+    },
+    {
+      "caseId": "washer-row-017",
+      "caseKind": "NORMAL",
+      "expectedModelName": "W-OD85-ID80-T80",
+      "input": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 80,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 85,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 80,
+          "unit": "mm"
+        }
+      ],
+      "expectedReadback": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 80,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 85,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 80,
+          "unit": "mm"
+        }
+      ],
+      "expectedKeyDimensions": [
+        {
+          "dimensionCode": "INNER_DIAMETER",
+          "value": 80,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "OUTER_DIAMETER",
+          "value": 85,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "THICKNESS",
+          "value": 80,
+          "unit": "mm",
+          "tolerance": 0.001
+        }
+      ]
+    },
+    {
+      "caseId": "washer-row-018",
+      "caseKind": "NORMAL",
+      "expectedModelName": "W-OD90-ID85-T85",
+      "input": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 85,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 90,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 85,
+          "unit": "mm"
+        }
+      ],
+      "expectedReadback": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 85,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 90,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 85,
+          "unit": "mm"
+        }
+      ],
+      "expectedKeyDimensions": [
+        {
+          "dimensionCode": "INNER_DIAMETER",
+          "value": 85,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "OUTER_DIAMETER",
+          "value": 90,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "THICKNESS",
+          "value": 85,
+          "unit": "mm",
+          "tolerance": 0.001
+        }
+      ]
+    },
+    {
+      "caseId": "washer-row-019",
+      "caseKind": "NORMAL",
+      "expectedModelName": "W-OD95-ID90-T90",
+      "input": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 90,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 95,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 90,
+          "unit": "mm"
+        }
+      ],
+      "expectedReadback": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 90,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 95,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 90,
+          "unit": "mm"
+        }
+      ],
+      "expectedKeyDimensions": [
+        {
+          "dimensionCode": "INNER_DIAMETER",
+          "value": 90,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "OUTER_DIAMETER",
+          "value": 95,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "THICKNESS",
+          "value": 90,
+          "unit": "mm",
+          "tolerance": 0.001
+        }
+      ]
+    },
+    {
+      "caseId": "washer-row-020",
+      "caseKind": "NORMAL",
+      "expectedModelName": "W-OD100-ID95-T95",
+      "input": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 95,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 100,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 95,
+          "unit": "mm"
+        }
+      ],
+      "expectedReadback": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 95,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 100,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 95,
+          "unit": "mm"
+        }
+      ],
+      "expectedKeyDimensions": [
+        {
+          "dimensionCode": "INNER_DIAMETER",
+          "value": 95,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "OUTER_DIAMETER",
+          "value": 100,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "THICKNESS",
+          "value": 95,
+          "unit": "mm",
+          "tolerance": 0.001
+        }
+      ]
+    },
+    {
+      "caseId": "washer-row-021",
+      "caseKind": "NORMAL",
+      "expectedModelName": "W-OD105-ID100-T100",
+      "input": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 100,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 105,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 100,
+          "unit": "mm"
+        }
+      ],
+      "expectedReadback": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 100,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 105,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 100,
+          "unit": "mm"
+        }
+      ],
+      "expectedKeyDimensions": [
+        {
+          "dimensionCode": "INNER_DIAMETER",
+          "value": 100,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "OUTER_DIAMETER",
+          "value": 105,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "THICKNESS",
+          "value": 100,
+          "unit": "mm",
+          "tolerance": 0.001
+        }
+      ]
+    },
+    {
+      "caseId": "washer-row-022",
+      "caseKind": "NORMAL",
+      "expectedModelName": "W-OD110-ID105-T105",
+      "input": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 105,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 110,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 105,
+          "unit": "mm"
+        }
+      ],
+      "expectedReadback": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 105,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 110,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 105,
+          "unit": "mm"
+        }
+      ],
+      "expectedKeyDimensions": [
+        {
+          "dimensionCode": "INNER_DIAMETER",
+          "value": 105,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "OUTER_DIAMETER",
+          "value": 110,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "THICKNESS",
+          "value": 105,
+          "unit": "mm",
+          "tolerance": 0.001
+        }
+      ]
+    },
+    {
+      "caseId": "washer-row-023",
+      "caseKind": "NORMAL",
+      "expectedModelName": "W-OD115-ID110-T110",
+      "input": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 110,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 115,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 110,
+          "unit": "mm"
+        }
+      ],
+      "expectedReadback": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 110,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 115,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 110,
+          "unit": "mm"
+        }
+      ],
+      "expectedKeyDimensions": [
+        {
+          "dimensionCode": "INNER_DIAMETER",
+          "value": 110,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "OUTER_DIAMETER",
+          "value": 115,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "THICKNESS",
+          "value": 110,
+          "unit": "mm",
+          "tolerance": 0.001
+        }
+      ]
+    },
+    {
+      "caseId": "washer-row-024",
+      "caseKind": "NORMAL",
+      "expectedModelName": "W-OD120-ID115-T115",
+      "input": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 115,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 120,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 115,
+          "unit": "mm"
+        }
+      ],
+      "expectedReadback": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 115,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 120,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 115,
+          "unit": "mm"
+        }
+      ],
+      "expectedKeyDimensions": [
+        {
+          "dimensionCode": "INNER_DIAMETER",
+          "value": 115,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "OUTER_DIAMETER",
+          "value": 120,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "THICKNESS",
+          "value": 115,
+          "unit": "mm",
+          "tolerance": 0.001
+        }
+      ]
+    },
+    {
+      "caseId": "washer-row-025",
+      "caseKind": "NORMAL",
+      "expectedModelName": "W-OD125-ID120-T120",
+      "input": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 120,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 125,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 120,
+          "unit": "mm"
+        }
+      ],
+      "expectedReadback": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 120,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 125,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 120,
+          "unit": "mm"
+        }
+      ],
+      "expectedKeyDimensions": [
+        {
+          "dimensionCode": "INNER_DIAMETER",
+          "value": 120,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "OUTER_DIAMETER",
+          "value": 125,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "THICKNESS",
+          "value": 120,
+          "unit": "mm",
+          "tolerance": 0.001
+        }
+      ]
+    },
+    {
+      "caseId": "washer-row-026",
+      "caseKind": "NORMAL",
+      "expectedModelName": "W-OD130-ID125-T125",
+      "input": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 125,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 130,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 125,
+          "unit": "mm"
+        }
+      ],
+      "expectedReadback": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 125,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 130,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 125,
+          "unit": "mm"
+        }
+      ],
+      "expectedKeyDimensions": [
+        {
+          "dimensionCode": "INNER_DIAMETER",
+          "value": 125,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "OUTER_DIAMETER",
+          "value": 130,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "THICKNESS",
+          "value": 125,
+          "unit": "mm",
+          "tolerance": 0.001
+        }
+      ]
+    },
+    {
+      "caseId": "washer-row-027",
+      "caseKind": "NORMAL",
+      "expectedModelName": "W-OD135-ID130-T130",
+      "input": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 130,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 135,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 130,
+          "unit": "mm"
+        }
+      ],
+      "expectedReadback": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 130,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 135,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 130,
+          "unit": "mm"
+        }
+      ],
+      "expectedKeyDimensions": [
+        {
+          "dimensionCode": "INNER_DIAMETER",
+          "value": 130,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "OUTER_DIAMETER",
+          "value": 135,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "THICKNESS",
+          "value": 130,
+          "unit": "mm",
+          "tolerance": 0.001
+        }
+      ]
+    },
+    {
+      "caseId": "washer-row-028",
+      "caseKind": "NORMAL",
+      "expectedModelName": "W-OD140-ID135-T135",
+      "input": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 135,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 140,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 135,
+          "unit": "mm"
+        }
+      ],
+      "expectedReadback": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 135,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 140,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 135,
+          "unit": "mm"
+        }
+      ],
+      "expectedKeyDimensions": [
+        {
+          "dimensionCode": "INNER_DIAMETER",
+          "value": 135,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "OUTER_DIAMETER",
+          "value": 140,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "THICKNESS",
+          "value": 135,
+          "unit": "mm",
+          "tolerance": 0.001
+        }
+      ]
+    },
+    {
+      "caseId": "washer-row-029",
+      "caseKind": "NORMAL",
+      "expectedModelName": "W-OD145-ID140-T140",
+      "input": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 140,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 145,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 140,
+          "unit": "mm"
+        }
+      ],
+      "expectedReadback": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 140,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 145,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 140,
+          "unit": "mm"
+        }
+      ],
+      "expectedKeyDimensions": [
+        {
+          "dimensionCode": "INNER_DIAMETER",
+          "value": 140,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "OUTER_DIAMETER",
+          "value": 145,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "THICKNESS",
+          "value": 140,
+          "unit": "mm",
+          "tolerance": 0.001
+        }
+      ]
+    },
+    {
+      "caseId": "washer-row-030",
+      "caseKind": "BOUNDARY",
+      "expectedModelName": "W-OD150-ID145-T145",
+      "input": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 145,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 150,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 145,
+          "unit": "mm"
+        }
+      ],
+      "expectedReadback": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 145,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 150,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 145,
+          "unit": "mm"
+        }
+      ],
+      "expectedKeyDimensions": [
+        {
+          "dimensionCode": "INNER_DIAMETER",
+          "value": 145,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "OUTER_DIAMETER",
+          "value": 150,
+          "unit": "mm",
+          "tolerance": 0.001
+        },
+        {
+          "dimensionCode": "THICKNESS",
+          "value": 145,
+          "unit": "mm",
+          "tolerance": 0.001
+        }
+      ]
+    }
+  ],
+  "invalidCases": [
+    {
+      "caseId": "washer-invalid-inner-not-positive",
+      "input": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 0,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 10,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 5,
+          "unit": "mm"
+        }
+      ],
+      "expectedErrorCode": "WASHER_INNER_NOT_POSITIVE"
+    },
+    {
+      "caseId": "washer-invalid-inner-equals-outer",
+      "input": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 10,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 10,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 5,
+          "unit": "mm"
+        }
+      ],
+      "expectedErrorCode": "WASHER_INNER_NOT_LESS_THAN_OUTER"
+    },
+    {
+      "caseId": "washer-invalid-thickness-not-positive",
+      "input": [
+        {
+          "parameterCode": "INNER_DIAMETER",
+          "value": 5,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "OUTER_DIAMETER",
+          "value": 10,
+          "unit": "mm"
+        },
+        {
+          "parameterCode": "THICKNESS",
+          "value": 0,
+          "unit": "mm"
+        }
+      ],
+      "expectedErrorCode": "WASHER_THICKNESS_NOT_POSITIVE"
+    }
+  ],
+  "businessApproval": {
+    "status": "APPROVED",
+    "approvedBy": "business-owner",
+    "approvedAt": "2026-07-25T11:34:41+08:00"
+  }
+}

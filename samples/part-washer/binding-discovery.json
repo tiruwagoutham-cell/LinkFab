@@ -1,0 +1,91 @@
+{
+  "schema": "linkfab-washer-binding-discovery.v1",
+  "workPackage": "LF-P0-005",
+  "mode": "READ_ONLY",
+  "evidenceRunId": "lf-p0-005-discovery-002",
+  "startedAt": "2026-07-25T04:02:58.3773449+00:00",
+  "completedAt": "2026-07-25T04:03:05.0174444+00:00",
+  "sourceChecksum": "sha256:f996e98c9be8d9727af70a98ece921815bf10d2ec77c6e6e2e5872cfd81b27d6",
+  "workingCopyChecksum": "sha256:f996e98c9be8d9727af70a98ece921815bf10d2ec77c6e6e2e5872cfd81b27d6",
+  "solidWorksRevision": "33.5.0",
+  "documentType": "PART",
+  "documentTypeValue": 1,
+  "activeConfiguration": "默认",
+  "openError": 0,
+  "openWarning": 0,
+  "configurations": [
+    {
+      "name": "默认",
+      "equations": [
+        {
+          "index": 0,
+          "target": "\"外径\"",
+          "expression": "\"外径\"= 10",
+          "isGlobalVariable": true,
+          "valueInternal": 10
+        },
+        {
+          "index": 1,
+          "target": "\"内径\"",
+          "expression": "\"内径\"= 5",
+          "isGlobalVariable": true,
+          "valueInternal": 5
+        },
+        {
+          "index": 2,
+          "target": "\"高度\"",
+          "expression": "\"高度\"= 5",
+          "isGlobalVariable": true,
+          "valueInternal": 5
+        },
+        {
+          "index": 3,
+          "target": "\"D1@草图1\"",
+          "expression": "\"D1@草图1\"=\"外径\"",
+          "isGlobalVariable": false,
+          "valueInternal": 10
+        },
+        {
+          "index": 4,
+          "target": "\"D2@草图1\"",
+          "expression": "\"D2@草图1\"=\"内径\"",
+          "isGlobalVariable": false,
+          "valueInternal": 5
+        },
+        {
+          "index": 5,
+          "target": "\"D1@凸台-拉伸1\"",
+          "expression": "\"D1@凸台-拉伸1\"=\"高度\"",
+          "isGlobalVariable": false,
+          "valueInternal": 5
+        }
+      ]
+    }
+  ],
+  "parameterBindings": [
+    {
+      "parameterCode": "INNER_DIAMETER",
+      "targetKind": "ROOT_DOCUMENT",
+      "fieldKind": "EQUATION",
+      "configuration": "默认",
+      "equationName": "\"内径\"",
+      "equationIndex": 1
+    },
+    {
+      "parameterCode": "OUTER_DIAMETER",
+      "targetKind": "ROOT_DOCUMENT",
+      "fieldKind": "EQUATION",
+      "configuration": "默认",
+      "equationName": "\"外径\"",
+      "equationIndex": 0
+    },
+    {
+      "parameterCode": "THICKNESS",
+      "targetKind": "ROOT_DOCUMENT",
+      "fieldKind": "EQUATION",
+      "configuration": "默认",
+      "equationName": "\"高度\"",
+      "equationIndex": 2
+    }
+  ]
+}

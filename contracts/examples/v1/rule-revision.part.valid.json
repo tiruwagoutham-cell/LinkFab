@@ -1,0 +1,40 @@
+{
+  "schema": "rule-revision.v1",
+  "tenantId": "tenant-001",
+  "ruleRevisionId": "washer-rule-rev-001",
+  "productRevisionId": "washer-product-rev-001",
+  "languageVersion": "1.0.0",
+  "status": "VALIDATED",
+  "ast": {
+    "astSchema": "linkfab-rule-ast.v1",
+    "rootNodeId": "program-001",
+    "nodes": [
+      {
+        "nodeId": "program-001",
+        "nodeType": "PROGRAM",
+        "dependencies": []
+      },
+      {
+        "nodeId": "model-name-001",
+        "nodeType": "MODEL_NAME",
+        "outputParameterId": "resolved-model-name",
+        "dependencies": [
+          "washer-inner-diameter",
+          "washer-outer-diameter",
+          "washer-thickness"
+        ]
+      }
+    ]
+  },
+  "sourceText": "MODEL_NAME = \"W-\" + @INNER_DIAMETER + \"-\" + @OUTER_DIAMETER + \"-\" + @THICKNESS",
+  "blockDocument": {
+    "format": "linkfab-blocks.v1",
+    "checksum": "sha256:eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+  },
+  "validation": {
+    "status": "VALID",
+    "errors": [],
+    "warnings": []
+  },
+  "createdAt": "2026-07-25T02:30:00Z"
+}

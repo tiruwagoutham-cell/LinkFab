@@ -1,0 +1,119 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.linkfab.local/v1/model-template.schema.json",
+  "title": "ModelTemplate v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "tenantId",
+    "modelTemplateId",
+    "modelTemplateRevisionId",
+    "documentType",
+    "originalFileName",
+    "sourceObjectKey",
+    "sourceChecksum",
+    "solidWorksMajorVersion",
+    "rootConfiguration",
+    "dependencies",
+    "components",
+    "createdAt"
+  ],
+  "properties": {
+    "schema": {
+      "const": "model-template.v1"
+    },
+    "tenantId": {
+      "$ref": "common.schema.json#/$defs/ResourceId"
+    },
+    "modelTemplateId": {
+      "$ref": "common.schema.json#/$defs/ResourceId"
+    },
+    "modelTemplateRevisionId": {
+      "$ref": "common.schema.json#/$defs/ResourceId"
+    },
+    "documentType": {
+      "$ref": "common.schema.json#/$defs/DocumentType"
+    },
+    "originalFileName": {
+      "$ref": "common.schema.json#/$defs/SafeFileName"
+    },
+    "sourceObjectKey": {
+      "$ref": "common.schema.json#/$defs/StorageObjectKey"
+    },
+    "sourceChecksum": {
+      "$ref": "common.schema.json#/$defs/Sha256"
+    },
+    "solidWorksMajorVersion": {
+      "type": "integer",
+      "const": 2025
+    },
+    "rootConfiguration": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 255
+    },
+    "dependencies": {
+      "type": "array",
+      "items": {
+        "$ref": "common.schema.json#/$defs/ModelDependency"
+      }
+    },
+    "components": {
+      "type": "array",
+      "items": {
+        "$ref": "common.schema.json#/$defs/ComponentSnapshot"
+      }
+    },
+    "createdAt": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "documentType": {
+            "const": "PART"
+          }
+        },
+        "required": [
+          "documentType"
+        ]
+      },
+      "then": {
+        "properties": {
+          "originalFileName": {
+            "type": "string",
+            "pattern": "\\.(?:SLDPRT|sldprt)$"
+          },
+          "dependencies": {
+            "type": "array",
+            "maxItems": 0
+          },
+          "components": {
+            "type": "array",
+            "maxItems": 0
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "originalFileName": {
+            "type": "string",
+            "pattern": "\\.(?:SLDASM|sldasm)$"
+          },
+          "dependencies": {
+            "type": "array",
+            "minItems": 1
+          },
+          "components": {
+            "type": "array",
+            "minItems": 1
+          }
+        }
+      }
+    }
+  ]
+}

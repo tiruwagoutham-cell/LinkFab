@@ -1,0 +1,45 @@
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Node.js
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# .NET and Visual Studio
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Generated artifacts and logs
+artifacts/
+logs/
+*.log
+TestResults/
+
+# Local CAD sources and working directories
+*.SLDPRT
+*.SLDASM
+*.SLDDRW
+*.sldprt
+*.sldasm
+*.slddrw
+samples/**/private/
+samples/**/*.SLDPRT
+samples/**/*.SLDASM
+samples/**/*.SLDDRW
+samples/**/*.sldprt
+samples/**/*.sldasm
+samples/**/*.slddrw
+work/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

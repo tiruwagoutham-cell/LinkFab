@@ -1,0 +1,21 @@
+{
+  "schema": "artifact.v1",
+  "artifactId": "artifact-step-001",
+  "tenantId": "tenant-001",
+  "jobId": "job-part-001",
+  "type": "STEP",
+  "visibility": "PRIVATE",
+  "storageObjectKey": "private/jobs/job-part-001/W-10-20-1.step",
+  "mediaType": "model/step",
+  "sizeBytes": 204800,
+  "checksum": "sha256:3333333333333333333333333333333333333333333333333333333333333333",
+  "validation": {
+    "status": "VALID",
+    "checks": [
+      "non-empty",
+      "step-header"
+    ],
+    "warnings": []
+  },
+  "createdAt": "2026-07-25T02:31:00Z"
+}

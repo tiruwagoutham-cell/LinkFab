@@ -1,0 +1,10 @@
+{
+  "name": "@linkfab/web",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Dependency-free P0 repository baseline for the future LinkFab web application",
+  "scripts": {
+    "verify": "node --test tests/*.test.mjs"
+  }
+}

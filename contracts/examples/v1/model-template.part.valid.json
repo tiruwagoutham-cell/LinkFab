@@ -1,0 +1,15 @@
+{
+  "schema": "model-template.v1",
+  "tenantId": "tenant-001",
+  "modelTemplateId": "washer-template",
+  "modelTemplateRevisionId": "washer-template-rev-001",
+  "documentType": "PART",
+  "originalFileName": "washer.SLDPRT",
+  "sourceObjectKey": "private/templates/washer/rev-001/washer.SLDPRT",
+  "sourceChecksum": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "solidWorksMajorVersion": 2025,
+  "rootConfiguration": "Default",
+  "dependencies": [],
+  "components": [],
+  "createdAt": "2026-07-25T02:30:00Z"
+}

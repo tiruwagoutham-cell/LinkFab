@@ -1,0 +1,466 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.linkfab.local/samples/part-washer/acceptance-package.v1.schema.json",
+  "title": "LinkFab washer acceptance package v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "packageId",
+    "provenance",
+    "source",
+    "parameters",
+    "namingRule",
+    "requiredArtifacts",
+    "standardModels",
+    "invalidCases",
+    "businessApproval"
+  ],
+  "properties": {
+    "schema": {
+      "const": "linkfab-washer-acceptance.v1"
+    },
+    "packageId": {
+      "$ref": "#/$defs/resourceId"
+    },
+    "provenance": {
+      "type": "string",
+      "enum": [
+        "USER_PROVIDED",
+        "SYNTHETIC_TEST"
+      ]
+    },
+    "source": {
+      "$ref": "#/$defs/source"
+    },
+    "parameters": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "$ref": "#/$defs/parameter"
+      }
+    },
+    "namingRule": {
+      "$ref": "#/$defs/namingRule"
+    },
+    "requiredArtifacts": {
+      "type": "array",
+      "minItems": 2,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "enum": [
+          "STEP",
+          "GLB"
+        ]
+      }
+    },
+    "standardModels": {
+      "type": "array",
+      "minItems": 20,
+      "maxItems": 50,
+      "items": {
+        "$ref": "#/$defs/standardModel"
+      }
+    },
+    "invalidCases": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "$ref": "#/$defs/invalidCase"
+      }
+    },
+    "businessApproval": {
+      "$ref": "#/$defs/businessApproval"
+    }
+  },
+  "$defs": {
+    "resourceId": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 128,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]+$"
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^sha256:[a-f0-9]{64}$"
+    },
+    "safeRelativePath": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512,
+      "pattern": "^(?![A-Za-z]:)(?![\\\\/])(?!.*\\.\\.)[A-Za-z0-9._/\\-]+$"
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "fileName",
+        "privateRelativePath",
+        "checksum",
+        "documentType",
+        "configurationStatus",
+        "configuration",
+        "solidWorksVersion"
+      ],
+      "properties": {
+        "fileName": {
+          "type": "string",
+          "pattern": "^[^\\\\/:*?\"<>|]+\\.[Ss][Ll][Dd][Pp][Rr][Tt]$"
+        },
+        "privateRelativePath": {
+          "allOf": [
+            {
+              "$ref": "#/$defs/safeRelativePath"
+            },
+            {
+              "type": "string",
+              "pattern": "^private/.+\\.[Ss][Ll][Dd][Pp][Rr][Tt]$"
+            }
+          ]
+        },
+        "checksum": {
+          "$ref": "#/$defs/sha256"
+        },
+        "documentType": {
+          "const": "PART"
+        },
+        "configurationStatus": {
+          "type": "string",
+          "enum": [
+            "CONFIRMED",
+            "PENDING_DISCOVERY"
+          ]
+        },
+        "configuration": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 255
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "solidWorksVersion": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "configurationStatus": {
+                "const": "CONFIRMED"
+              }
+            },
+            "required": [
+              "configurationStatus"
+            ]
+          },
+          "then": {
+            "properties": {
+              "configuration": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 255
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "configuration": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "parameter": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "parameterCode",
+        "parameterId",
+        "unit",
+        "readbackTolerance",
+        "binding"
+      ],
+      "properties": {
+        "parameterCode": {
+          "type": "string",
+          "pattern": "^[A-Z][A-Z0-9_]*$"
+        },
+        "parameterId": {
+          "$ref": "#/$defs/resourceId"
+        },
+        "unit": {
+          "const": "mm"
+        },
+        "readbackTolerance": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "binding": {
+          "$ref": "#/$defs/bindingState"
+        }
+      }
+    },
+    "bindingState": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/equationBinding"
+        },
+        {
+          "$ref": "#/$defs/pendingBinding"
+        }
+      ]
+    },
+    "pendingBinding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status"
+      ],
+      "properties": {
+        "status": {
+          "const": "PENDING_DISCOVERY"
+        }
+      }
+    },
+    "equationBinding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "targetKind",
+        "fieldKind",
+        "configuration",
+        "equationName"
+      ],
+      "properties": {
+        "targetKind": {
+          "const": "ROOT_DOCUMENT"
+        },
+        "fieldKind": {
+          "const": "EQUATION"
+        },
+        "configuration": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 255
+        },
+        "equationName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 255
+        }
+      }
+    },
+    "namingRule": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "pattern",
+        "trimTrailingZeros"
+      ],
+      "properties": {
+        "pattern": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 255,
+          "pattern": "^[^\\\\/:*?\"<>|]+$"
+        },
+        "trimTrailingZeros": {
+          "type": "boolean"
+        }
+      }
+    },
+    "parameterValue": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "parameterCode",
+        "value",
+        "unit"
+      ],
+      "properties": {
+        "parameterCode": {
+          "type": "string",
+          "pattern": "^[A-Z][A-Z0-9_]*$"
+        },
+        "value": {
+          "type": "number"
+        },
+        "unit": {
+          "const": "mm"
+        }
+      }
+    },
+    "expectedDimension": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "dimensionCode",
+        "value",
+        "unit",
+        "tolerance"
+      ],
+      "properties": {
+        "dimensionCode": {
+          "type": "string",
+          "pattern": "^[A-Z][A-Z0-9_]*$"
+        },
+        "value": {
+          "type": "number"
+        },
+        "unit": {
+          "const": "mm"
+        },
+        "tolerance": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      }
+    },
+    "standardModel": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "caseId",
+        "caseKind",
+        "expectedModelName",
+        "input",
+        "expectedReadback",
+        "expectedKeyDimensions"
+      ],
+      "properties": {
+        "caseId": {
+          "$ref": "#/$defs/resourceId"
+        },
+        "caseKind": {
+          "type": "string",
+          "enum": [
+            "NORMAL",
+            "BOUNDARY"
+          ]
+        },
+        "expectedModelName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 255,
+          "pattern": "^[^\\\\/:*?\"<>|]+$"
+        },
+        "input": {
+          "$ref": "#/$defs/parameterValues"
+        },
+        "expectedReadback": {
+          "$ref": "#/$defs/parameterValues"
+        },
+        "expectedKeyDimensions": {
+          "type": "array",
+          "minItems": 3,
+          "items": {
+            "$ref": "#/$defs/expectedDimension"
+          }
+        }
+      }
+    },
+    "parameterValues": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "$ref": "#/$defs/parameterValue"
+      }
+    },
+    "invalidCase": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "caseId",
+        "input",
+        "expectedErrorCode"
+      ],
+      "properties": {
+        "caseId": {
+          "$ref": "#/$defs/resourceId"
+        },
+        "input": {
+          "$ref": "#/$defs/parameterValues"
+        },
+        "expectedErrorCode": {
+          "$ref": "#/$defs/resourceId"
+        }
+      }
+    },
+    "businessApproval": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "approvedBy",
+        "approvedAt"
+      ],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "NOT_REVIEWED",
+            "APPROVED",
+            "REJECTED"
+          ]
+        },
+        "approvedBy": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1,
+          "maxLength": 255
+        },
+        "approvedAt": {
+          "oneOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "APPROVED"
+              }
+            },
+            "required": [
+              "status"
+            ]
+          },
+          "then": {
+            "properties": {
+              "approvedBy": {
+                "type": "string"
+              },
+              "approvedAt": {
+                "type": "string",
+                "format": "date-time"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "schema": "linkfab-assembly-com-discovery-evidence.v1",
+  "workPackage": "LF-P0-007",
+  "runId": "desk-discovery-002",
+  "startedAt": "2026-07-25T07:26:03.8509379+00:00",
+  "completedAt": "2026-07-25T07:26:12.5334101+00:00",
+  "machine": "RAINKO",
+  "solidWorksVersion": "33.5.0",
+  "status": "PASSED",
+  "documentType": "ASSEMBLY",
+  "rootConfiguration": "默认",
+  "openError": 0,
+  "openWarning": 0,
+  "sourceAndWorkingCopyChecksumsMatched": true,
+  "componentCount": 10,
+  "sharedSourceCount": 4,
+  "mismatches": [],
+  "componentBreakdown": {
+    "leg.SLDPRT": 4,
+    "long.SLDPRT": 2,
+    "short.SLDPRT": 3,
+    "wood.SLDPRT": 1
+  },
+  "rootBindings": [
+    {
+      "parameterCode": "L",
+      "equationIndex": 0,
+      "equationName": "\"L\"",
+      "isGlobalVariable": true,
+      "value": 600
+    },
+    {
+      "parameterCode": "W",
+      "equationIndex": 1,
+      "equationName": "\"W\"",
+      "isGlobalVariable": true,
+      "value": 300
+    },
+    {
+      "parameterCode": "H",
+      "equationIndex": 2,
+      "equationName": "\"H\"",
+      "isGlobalVariable": true,
+      "value": 300
+    }
+  ],
+  "sharedSources": [
+    {
+      "sourceRelativePath": "leg.SLDPRT",
+      "instanceCount": 4,
+      "equationCount": 0
+    },
+    {
+      "sourceRelativePath": "long.SLDPRT",
+      "instanceCount": 2,
+      "equationCount": 0
+    },
+    {
+      "sourceRelativePath": "short.SLDPRT",
+      "instanceCount": 3,
+      "equationCount": 0
+    },
+    {
+      "sourceRelativePath": "wood.SLDPRT",
+      "instanceCount": 1,
+      "equationCount": 4
+    }
+  ],
+  "solidWorksExitedAfterRun": true
+}

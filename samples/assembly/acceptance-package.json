@@ -1,0 +1,233 @@
+{
+  "schema": "linkfab-assembly-acceptance.v1",
+  "packageId": "desk-assembly-acceptance-001",
+  "workPackage": "LF-P0-006",
+  "provenance": "USER_PROVIDED_PACK_AND_GO",
+  "source": {
+    "packageRelativePath": "装配体",
+    "rootAssemblyRelativePath": "desk.SLDASM",
+    "modelMatrixRelativePath": "型号表.xlsx",
+    "solidWorksVersion": "33.5.0"
+  },
+  "files": [
+    {
+      "relativePath": "desk.SLDASM",
+      "documentType": "ASSEMBLY",
+      "sizeBytes": 298288,
+      "checksum": "sha256:ea767ff5d699ca4e5cd441aa8363cce368b0b120f349485a537877c8965908c4"
+    },
+    {
+      "relativePath": "leg.SLDPRT",
+      "documentType": "PART",
+      "sizeBytes": 282788,
+      "checksum": "sha256:b7fc5c72360191ff1cef2fe96602fa38f379ca36b09a4c6d61dc20483eb4c8a4"
+    },
+    {
+      "relativePath": "long.SLDPRT",
+      "documentType": "PART",
+      "sizeBytes": 249431,
+      "checksum": "sha256:e519cf3848d24d3e585fd639b48611322cbe9d3b2d274c7f23206caf816c87c9"
+    },
+    {
+      "relativePath": "short.SLDPRT",
+      "documentType": "PART",
+      "sizeBytes": 282791,
+      "checksum": "sha256:6069b60920ccca7dd5d989603c1f679d8d712978b5fad4b11c68247afc761d64"
+    },
+    {
+      "relativePath": "wood.SLDPRT",
+      "documentType": "PART",
+      "sizeBytes": 62881,
+      "checksum": "sha256:4d92b9990924367fc88be4d0d00aae60c8143be0100d7fec89877f0bfb5c5425"
+    },
+    {
+      "relativePath": "型号表.xlsx",
+      "documentType": "MODEL_MATRIX",
+      "sizeBytes": 10513,
+      "checksum": "sha256:18bc9f4f082842d7de81caa2920e02c4daf280a996a90d8dd3b568872b4320ba"
+    }
+  ],
+  "parameterMatrix": {
+    "unit": "mm",
+    "sourceSheet": "Sheet1",
+    "sourceRange": "A1:C33",
+    "parameterCodes": [
+      "L",
+      "W",
+      "H"
+    ],
+    "modelCount": 32
+  },
+  "assemblyExpectation": {
+    "root": {
+      "instancePath": "desk-1",
+      "displayName": "desk-1",
+      "sourceRelativePath": "desk.SLDASM",
+      "referencedConfiguration": "默认"
+    },
+    "expectedInstanceCount": 10,
+    "components": [
+      {
+        "instancePath": "desk-1/leg-1",
+        "displayName": "leg-1",
+        "documentType": "PART",
+        "referencedConfiguration": "默认",
+        "suppressionState": "RESOLVED",
+        "isLightweight": false,
+        "isVirtual": false,
+        "sharedSourceIdentity": {
+          "sourceRelativePath": "leg.SLDPRT",
+          "referencedConfiguration": "默认"
+        }
+      },
+      {
+        "instancePath": "desk-1/leg-2",
+        "displayName": "leg-2",
+        "documentType": "PART",
+        "referencedConfiguration": "默认",
+        "suppressionState": "RESOLVED",
+        "isLightweight": false,
+        "isVirtual": false,
+        "sharedSourceIdentity": {
+          "sourceRelativePath": "leg.SLDPRT",
+          "referencedConfiguration": "默认"
+        }
+      },
+      {
+        "instancePath": "desk-1/leg-3",
+        "displayName": "leg-3",
+        "documentType": "PART",
+        "referencedConfiguration": "默认",
+        "suppressionState": "RESOLVED",
+        "isLightweight": false,
+        "isVirtual": false,
+        "sharedSourceIdentity": {
+          "sourceRelativePath": "leg.SLDPRT",
+          "referencedConfiguration": "默认"
+        }
+      },
+      {
+        "instancePath": "desk-1/leg-4",
+        "displayName": "leg-4",
+        "documentType": "PART",
+        "referencedConfiguration": "默认",
+        "suppressionState": "RESOLVED",
+        "isLightweight": false,
+        "isVirtual": false,
+        "sharedSourceIdentity": {
+          "sourceRelativePath": "leg.SLDPRT",
+          "referencedConfiguration": "默认"
+        }
+      },
+      {
+        "instancePath": "desk-1/long-1",
+        "displayName": "long-1",
+        "documentType": "PART",
+        "referencedConfiguration": "默认",
+        "suppressionState": "RESOLVED",
+        "isLightweight": false,
+        "isVirtual": false,
+        "sharedSourceIdentity": {
+          "sourceRelativePath": "long.SLDPRT",
+          "referencedConfiguration": "默认"
+        }
+      },
+      {
+        "instancePath": "desk-1/long-2",
+        "displayName": "long-2",
+        "documentType": "PART",
+        "referencedConfiguration": "默认",
+        "suppressionState": "RESOLVED",
+        "isLightweight": false,
+        "isVirtual": false,
+        "sharedSourceIdentity": {
+          "sourceRelativePath": "long.SLDPRT",
+          "referencedConfiguration": "默认"
+        }
+      },
+      {
+        "instancePath": "desk-1/short-1",
+        "displayName": "short-1",
+        "documentType": "PART",
+        "referencedConfiguration": "默认",
+        "suppressionState": "RESOLVED",
+        "isLightweight": false,
+        "isVirtual": false,
+        "sharedSourceIdentity": {
+          "sourceRelativePath": "short.SLDPRT",
+          "referencedConfiguration": "默认"
+        }
+      },
+      {
+        "instancePath": "desk-1/short-2",
+        "displayName": "short-2",
+        "documentType": "PART",
+        "referencedConfiguration": "默认",
+        "suppressionState": "RESOLVED",
+        "isLightweight": false,
+        "isVirtual": false,
+        "sharedSourceIdentity": {
+          "sourceRelativePath": "short.SLDPRT",
+          "referencedConfiguration": "默认"
+        }
+      },
+      {
+        "instancePath": "desk-1/short-3",
+        "displayName": "short-3",
+        "documentType": "PART",
+        "referencedConfiguration": "默认",
+        "suppressionState": "RESOLVED",
+        "isLightweight": false,
+        "isVirtual": false,
+        "sharedSourceIdentity": {
+          "sourceRelativePath": "short.SLDPRT",
+          "referencedConfiguration": "默认"
+        }
+      },
+      {
+        "instancePath": "desk-1/wood-1",
+        "displayName": "wood-1",
+        "documentType": "PART",
+        "referencedConfiguration": "默认",
+        "suppressionState": "RESOLVED",
+        "isLightweight": false,
+        "isVirtual": false,
+        "sharedSourceIdentity": {
+          "sourceRelativePath": "wood.SLDPRT",
+          "referencedConfiguration": "默认"
+        }
+      }
+    ],
+    "sharedSources": [
+      {
+        "sourceRelativePath": "leg.SLDPRT",
+        "referencedConfiguration": "默认",
+        "expectedInstanceCount": 4
+      },
+      {
+        "sourceRelativePath": "long.SLDPRT",
+        "referencedConfiguration": "默认",
+        "expectedInstanceCount": 2
+      },
+      {
+        "sourceRelativePath": "short.SLDPRT",
+        "referencedConfiguration": "默认",
+        "expectedInstanceCount": 3
+      },
+      {
+        "sourceRelativePath": "wood.SLDPRT",
+        "referencedConfiguration": "默认",
+        "expectedInstanceCount": 1
+      }
+    ]
+  },
+  "missingReferencePolicy": {
+    "errorCode": "ASSEMBLY_DEPENDENCY_MISSING",
+    "blocksComSpike": true
+  },
+  "businessApproval": {
+    "status": "APPROVED",
+    "approvedBy": "business-owner",
+    "approvedAt": "2026-07-25T15:24:50+08:00"
+  }
+}

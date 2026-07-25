@@ -1,0 +1,99 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.linkfab.local/v1/artifact.schema.json",
+  "title": "Artifact v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "artifactId",
+    "tenantId",
+    "jobId",
+    "type",
+    "visibility",
+    "storageObjectKey",
+    "mediaType",
+    "sizeBytes",
+    "checksum",
+    "validation",
+    "createdAt"
+  ],
+  "properties": {
+    "schema": {
+      "const": "artifact.v1"
+    },
+    "artifactId": {
+      "$ref": "common.schema.json#/$defs/ResourceId"
+    },
+    "tenantId": {
+      "$ref": "common.schema.json#/$defs/ResourceId"
+    },
+    "jobId": {
+      "$ref": "common.schema.json#/$defs/ResourceId"
+    },
+    "type": {
+      "$ref": "common.schema.json#/$defs/ArtifactType"
+    },
+    "visibility": {
+      "type": "string",
+      "enum": [
+        "PRIVATE",
+        "PUBLIC"
+      ]
+    },
+    "storageObjectKey": {
+      "$ref": "common.schema.json#/$defs/StorageObjectKey"
+    },
+    "mediaType": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 255
+    },
+    "sizeBytes": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "checksum": {
+      "$ref": "common.schema.json#/$defs/Sha256"
+    },
+    "validation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "checks",
+        "warnings"
+      ],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "VALID",
+            "INVALID",
+            "NOT_RUN"
+          ]
+        },
+        "checks": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 255
+          }
+        },
+        "warnings": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 4096
+          }
+        }
+      }
+    },
+    "createdAt": {
+      "type": "string",
+      "format": "date-time"
+    }
+  }
+}

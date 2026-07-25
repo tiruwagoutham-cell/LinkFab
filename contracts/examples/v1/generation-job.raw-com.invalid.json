@@ -1,0 +1,47 @@
+{
+  "schema": "generation-job.v1",
+  "jobId": "job-unsafe-001",
+  "tenantId": "tenant-001",
+  "requestedByUserId": "user-001",
+  "taskSnapshotId": "snapshot-unsafe-001",
+  "productRevisionId": "washer-product-rev-001",
+  "ruleRevisionId": "washer-rule-rev-001",
+  "cadBindingRevisionId": "washer-binding-rev-001",
+  "parameterFingerprint": "sha256:6666666666666666666666666666666666666666666666666666666666666666",
+  "visibility": "PRIVATE",
+  "model": {
+    "modelTemplateRevisionId": "washer-template-rev-001",
+    "documentType": "PART",
+    "sourceChecksum": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "rootConfiguration": "Default",
+    "resolvedModelName": "unsafe"
+  },
+  "resolvedParameters": [
+    {
+      "parameterId": "washer-inner-diameter",
+      "value": 10,
+      "unit": "mm",
+      "source": "CUSTOMER_INPUT"
+    }
+  ],
+  "commands": [
+    {
+      "commandId": "cmd-unsafe",
+      "type": "ISldWorks.OpenDoc7",
+      "target": {
+        "targetKind": "ROOT_DOCUMENT",
+        "configuration": "Default"
+      }
+    }
+  ],
+  "requestedArtifacts": [
+    {
+      "type": "STEP",
+      "required": true
+    }
+  ],
+  "stage": "QUEUED",
+  "status": "QUEUED",
+  "attempt": 1,
+  "createdAt": "2026-07-25T02:30:00Z"
+}

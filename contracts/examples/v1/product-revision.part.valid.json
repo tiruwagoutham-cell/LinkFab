@@ -1,0 +1,22 @@
+{
+  "schema": "product-revision.v1",
+  "tenantId": "tenant-001",
+  "productId": "washer-product",
+  "productRevisionId": "washer-product-rev-001",
+  "revisionNumber": 1,
+  "status": "DRAFT",
+  "displayName": "标准垫圈",
+  "categoryPath": [
+    "紧固件",
+    "垫圈"
+  ],
+  "modelTemplateRevisionId": "washer-template-rev-001",
+  "ruleRevisionId": "washer-rule-rev-001",
+  "cadBindingRevisionId": "washer-binding-rev-001",
+  "parameterDefinitionIds": [
+    "washer-inner-diameter",
+    "washer-outer-diameter",
+    "washer-thickness"
+  ],
+  "createdAt": "2026-07-25T02:30:00Z"
+}

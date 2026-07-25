@@ -1,0 +1,153 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.linkfab.local/v1/parameter-definition.schema.json",
+  "title": "ParameterDefinition v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "tenantId",
+    "parameterDefinitionId",
+    "productRevisionId",
+    "code",
+    "displayName",
+    "dataType",
+    "unitType",
+    "unit",
+    "customerVisible",
+    "customerEditable",
+    "required",
+    "displayOrder"
+  ],
+  "properties": {
+    "schema": {
+      "const": "parameter-definition.v1"
+    },
+    "tenantId": {
+      "$ref": "common.schema.json#/$defs/ResourceId"
+    },
+    "parameterDefinitionId": {
+      "$ref": "common.schema.json#/$defs/ResourceId"
+    },
+    "productRevisionId": {
+      "$ref": "common.schema.json#/$defs/ResourceId"
+    },
+    "code": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "pattern": "^[A-Z][A-Z0-9_]*$"
+    },
+    "displayName": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 255
+    },
+    "dataType": {
+      "type": "string",
+      "enum": [
+        "NUMBER",
+        "INTEGER",
+        "BOOLEAN",
+        "ENUM",
+        "TEXT"
+      ]
+    },
+    "unitType": {
+      "type": "string",
+      "enum": [
+        "LENGTH",
+        "ANGLE",
+        "DIMENSIONLESS",
+        "COUNT",
+        "TEXT"
+      ]
+    },
+    "unit": {
+      "$ref": "common.schema.json#/$defs/Unit"
+    },
+    "customerVisible": {
+      "type": "boolean"
+    },
+    "customerEditable": {
+      "type": "boolean"
+    },
+    "required": {
+      "type": "boolean"
+    },
+    "displayOrder": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "numericRange": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "minimum",
+        "maximum",
+        "step"
+      ],
+      "properties": {
+        "minimum": {
+          "type": "number"
+        },
+        "maximum": {
+          "type": "number"
+        },
+        "step": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      }
+    },
+    "allowedValues": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "code",
+          "label",
+          "value"
+        ],
+        "properties": {
+          "code": {
+            "$ref": "common.schema.json#/$defs/ResourceId"
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 255
+          },
+          "value": {
+            "$ref": "common.schema.json#/$defs/ParameterValue"
+          }
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "dataType": {
+            "const": "ENUM"
+          }
+        },
+        "required": [
+          "dataType"
+        ]
+      },
+      "then": {
+        "properties": {
+          "allowedValues": {}
+        },
+        "required": [
+          "allowedValues"
+        ]
+      }
+    }
+  ]
+}

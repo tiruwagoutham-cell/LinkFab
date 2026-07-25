@@ -1,0 +1,241 @@
+{
+  "schema": "linkfab-assembly-com-spike-evidence.v1",
+  "workPackage": "LF-P0-007",
+  "machine": "RAINKO",
+  "solidWorksVersion": "33.5.0",
+  "completedAt": "2026-07-25T07:43:43.755Z",
+  "representativeSelection": "FIRST_MIDDLE_LAST",
+  "attemptsPerCase": 2,
+  "status": "PASSED",
+  "cases": [
+    {
+      "caseId": "desk-row-002",
+      "input": {
+        "L": 100,
+        "W": 50,
+        "H": 50
+      },
+      "artifactName": "desk-L100-W50-H50",
+      "status": "CONSISTENT",
+      "attempts": [
+        {
+          "attempt": 1,
+          "runId": "desk-row-002-attempt-001",
+          "status": "SUCCEEDED",
+          "componentCount": 10,
+          "sharedSourceCount": 4,
+          "writeCount": 5,
+          "modelWriteTargetCount": 2,
+          "modelWriteInvocations": {
+            "desk.SLDASM|默认": 1,
+            "wood.SLDPRT|默认": 1
+          },
+          "rootReadbacks": {
+            "L": 100,
+            "W": 50,
+            "H": 50
+          },
+          "woodReadbacks": {
+            "L": 100,
+            "W": 50
+          },
+          "rebuildStatus": "PASSED",
+          "step": {
+            "fileName": "desk-L100-W50-H50.step",
+            "sizeBytes": 1693107,
+            "sha256": "sha256:d3041da14b64407a11987041d661591b4e84db6ba2147aab32bb7495ac1c0452",
+            "dataSha256": "sha256:9f4454e641c5d4a2a5bd206da24d08e961748c1ad8e184547f9c1f80a874cd49",
+            "saveError": 0,
+            "saveWarning": 0,
+            "validationStatus": "VALID"
+          }
+        },
+        {
+          "attempt": 2,
+          "runId": "desk-row-002-attempt-002",
+          "status": "SUCCEEDED",
+          "componentCount": 10,
+          "sharedSourceCount": 4,
+          "writeCount": 5,
+          "modelWriteTargetCount": 2,
+          "modelWriteInvocations": {
+            "desk.SLDASM|默认": 1,
+            "wood.SLDPRT|默认": 1
+          },
+          "rootReadbacks": {
+            "L": 100,
+            "W": 50,
+            "H": 50
+          },
+          "woodReadbacks": {
+            "L": 100,
+            "W": 50
+          },
+          "rebuildStatus": "PASSED",
+          "step": {
+            "fileName": "desk-L100-W50-H50.step",
+            "sizeBytes": 1693123,
+            "sha256": "sha256:0c9474701a46c566eb03d95a853d0869a40681d536d824cca19cca203f8374bf",
+            "dataSha256": "sha256:9f4454e641c5d4a2a5bd206da24d08e961748c1ad8e184547f9c1f80a874cd49",
+            "saveError": 0,
+            "saveWarning": 0,
+            "validationStatus": "VALID"
+          }
+        }
+      ]
+    },
+    {
+      "caseId": "desk-row-018",
+      "input": {
+        "L": 1700,
+        "W": 850,
+        "H": 850
+      },
+      "artifactName": "desk-L1700-W850-H850",
+      "status": "CONSISTENT",
+      "attempts": [
+        {
+          "attempt": 1,
+          "runId": "desk-row-018-attempt-001",
+          "status": "SUCCEEDED",
+          "componentCount": 10,
+          "sharedSourceCount": 4,
+          "writeCount": 5,
+          "modelWriteTargetCount": 2,
+          "modelWriteInvocations": {
+            "desk.SLDASM|默认": 1,
+            "wood.SLDPRT|默认": 1
+          },
+          "rootReadbacks": {
+            "L": 1700,
+            "W": 850,
+            "H": 850
+          },
+          "woodReadbacks": {
+            "L": 1700,
+            "W": 850
+          },
+          "rebuildStatus": "PASSED",
+          "step": {
+            "fileName": "desk-L1700-W850-H850.step",
+            "sizeBytes": 1693169,
+            "sha256": "sha256:e0759bfcd87e273c91396a7051251d344b7f8c75f8beb50de509afa275ce69fe",
+            "dataSha256": "sha256:33b1f90aed0214419f51fc74f2f673492ee591fe654f6fabf5d71db1be764d2a",
+            "saveError": 0,
+            "saveWarning": 0,
+            "validationStatus": "VALID"
+          }
+        },
+        {
+          "attempt": 2,
+          "runId": "desk-row-018-attempt-002",
+          "status": "SUCCEEDED",
+          "componentCount": 10,
+          "sharedSourceCount": 4,
+          "writeCount": 5,
+          "modelWriteTargetCount": 2,
+          "modelWriteInvocations": {
+            "desk.SLDASM|默认": 1,
+            "wood.SLDPRT|默认": 1
+          },
+          "rootReadbacks": {
+            "L": 1700,
+            "W": 850,
+            "H": 850
+          },
+          "woodReadbacks": {
+            "L": 1700,
+            "W": 850
+          },
+          "rebuildStatus": "PASSED",
+          "step": {
+            "fileName": "desk-L1700-W850-H850.step",
+            "sizeBytes": 1693130,
+            "sha256": "sha256:b0200514b0b566de0bf6e904dbf448443f8c213a53874de6daadc70ef27c7ade",
+            "dataSha256": "sha256:33b1f90aed0214419f51fc74f2f673492ee591fe654f6fabf5d71db1be764d2a",
+            "saveError": 0,
+            "saveWarning": 0,
+            "validationStatus": "VALID"
+          }
+        }
+      ]
+    },
+    {
+      "caseId": "desk-row-033",
+      "input": {
+        "L": 3200,
+        "W": 1600,
+        "H": 1600
+      },
+      "artifactName": "desk-L3200-W1600-H1600",
+      "status": "CONSISTENT",
+      "attempts": [
+        {
+          "attempt": 1,
+          "runId": "desk-row-033-attempt-001",
+          "status": "SUCCEEDED",
+          "componentCount": 10,
+          "sharedSourceCount": 4,
+          "writeCount": 5,
+          "modelWriteTargetCount": 2,
+          "modelWriteInvocations": {
+            "desk.SLDASM|默认": 1,
+            "wood.SLDPRT|默认": 1
+          },
+          "rootReadbacks": {
+            "L": 3200,
+            "W": 1600,
+            "H": 1600
+          },
+          "woodReadbacks": {
+            "L": 3200,
+            "W": 1600
+          },
+          "rebuildStatus": "PASSED",
+          "step": {
+            "fileName": "desk-L3200-W1600-H1600.step",
+            "sizeBytes": 1693187,
+            "sha256": "sha256:f75eabb8fd0f73f67218229f7e276732dceb834bb31711435cf3b74d595f5131",
+            "dataSha256": "sha256:39d799b7b55b940d39b9ea3b57d42cce64bc2e4d930814160a75aa8900cb66a0",
+            "saveError": 0,
+            "saveWarning": 0,
+            "validationStatus": "VALID"
+          }
+        },
+        {
+          "attempt": 2,
+          "runId": "desk-row-033-attempt-002",
+          "status": "SUCCEEDED",
+          "componentCount": 10,
+          "sharedSourceCount": 4,
+          "writeCount": 5,
+          "modelWriteTargetCount": 2,
+          "modelWriteInvocations": {
+            "desk.SLDASM|默认": 1,
+            "wood.SLDPRT|默认": 1
+          },
+          "rootReadbacks": {
+            "L": 3200,
+            "W": 1600,
+            "H": 1600
+          },
+          "woodReadbacks": {
+            "L": 3200,
+            "W": 1600
+          },
+          "rebuildStatus": "PASSED",
+          "step": {
+            "fileName": "desk-L3200-W1600-H1600.step",
+            "sizeBytes": 1693191,
+            "sha256": "sha256:9f27c37e9e8bb94416b2eded6c544641e981bd2c079ba23622df064672740f05",
+            "dataSha256": "sha256:39d799b7b55b940d39b9ea3b57d42cce64bc2e4d930814160a75aa8900cb66a0",
+            "saveError": 0,
+            "saveWarning": 0,
+            "validationStatus": "VALID"
+          }
+        }
+      ]
+    }
+  ],
+  "solidWorksExitedAfterRun": true
+}

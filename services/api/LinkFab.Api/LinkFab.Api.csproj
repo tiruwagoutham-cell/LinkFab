@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\packages\contracts\LinkFab.Contracts\LinkFab.Contracts.csproj" />
+    <ProjectReference Include="..\..\..\packages\domain\LinkFab.Domain\LinkFab.Domain.csproj" />
+    <ProjectReference Include="..\..\..\packages\rule-engine\LinkFab.RuleEngine\LinkFab.RuleEngine.csproj" />
+  </ItemGroup>
+</Project>

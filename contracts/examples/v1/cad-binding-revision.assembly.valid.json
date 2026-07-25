@@ -1,0 +1,26 @@
+{
+  "schema": "cad-binding-revision.v1",
+  "tenantId": "tenant-001",
+  "cadBindingRevisionId": "washer-assembly-binding-rev-001",
+  "productRevisionId": "washer-assembly-product-rev-001",
+  "modelTemplateRevisionId": "washer-assembly-template-rev-001",
+  "status": "VALIDATED",
+  "bindings": [
+    {
+      "bindingId": "binding-component-inner-diameter",
+      "parameterId": "washer-inner-diameter",
+      "commandType": "SET_COMPONENT_EQUATION",
+      "target": {
+        "targetKind": "SHARED_COMPONENT_MODEL",
+        "fieldKind": "EQUATION",
+        "sourceIdentity": {
+          "sourceRelativePath": "parts/washer.SLDPRT",
+          "referencedConfiguration": "Default"
+        },
+        "equationName": "D_INNER"
+      },
+      "unit": "mm"
+    }
+  ],
+  "createdAt": "2026-07-25T02:30:00Z"
+}

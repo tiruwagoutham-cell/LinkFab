@@ -1,0 +1,521 @@
+{
+  "schema": "linkfab-washer-model-matrix.v1",
+  "provenance": "USER_PROVIDED_WORKBOOK",
+  "source": {
+    "fileName": "20-50型号表.xlsx",
+    "checksum": "sha256:09ee6bf1156b154fb2fc8a9359f411c862cf9952e35ecf979f72f31ed0a73d8b",
+    "sheetName": "Sheet1",
+    "range": "A2:C30",
+    "rowCount": 29
+  },
+  "unit": {
+    "proposed": "mm",
+    "status": "CONFIRMED"
+  },
+  "columnMapping": [
+    {
+      "sourceColumn": "A",
+      "sourceHeader": "外径",
+      "proposedParameterCode": "OUTER_DIAMETER",
+      "status": "DIRECT_HEADER_MATCH"
+    },
+    {
+      "sourceColumn": "B",
+      "sourceHeader": "内径",
+      "proposedParameterCode": "INNER_DIAMETER",
+      "status": "DIRECT_HEADER_MATCH"
+    },
+    {
+      "sourceColumn": "C",
+      "sourceHeader": "高度",
+      "proposedParameterCode": "THICKNESS",
+      "status": "CONFIRMED_BY_USER"
+    }
+  ],
+  "naming": {
+    "proposedPattern": "W-OD{OUTER_DIAMETER}-ID{INNER_DIAMETER}-T{THICKNESS}",
+    "status": "CONFIRMED"
+  },
+  "models": [
+    {
+      "caseId": "washer-row-002",
+      "sourceRow": 2,
+      "proposedCaseKind": "BOUNDARY",
+      "proposedModelName": "W-OD10-ID5-T5",
+      "input": {
+        "OUTER_DIAMETER": 10,
+        "INNER_DIAMETER": 5,
+        "THICKNESS": 5
+      },
+      "expectedReadback": {
+        "OUTER_DIAMETER": 10,
+        "INNER_DIAMETER": 5,
+        "THICKNESS": 5
+      }
+    },
+    {
+      "caseId": "washer-row-003",
+      "sourceRow": 3,
+      "proposedCaseKind": "NORMAL",
+      "proposedModelName": "W-OD15-ID5-T10",
+      "input": {
+        "OUTER_DIAMETER": 15,
+        "INNER_DIAMETER": 5,
+        "THICKNESS": 10
+      },
+      "expectedReadback": {
+        "OUTER_DIAMETER": 15,
+        "INNER_DIAMETER": 5,
+        "THICKNESS": 10
+      }
+    },
+    {
+      "caseId": "washer-row-004",
+      "sourceRow": 4,
+      "proposedCaseKind": "NORMAL",
+      "proposedModelName": "W-OD20-ID5-T15",
+      "input": {
+        "OUTER_DIAMETER": 20,
+        "INNER_DIAMETER": 5,
+        "THICKNESS": 15
+      },
+      "expectedReadback": {
+        "OUTER_DIAMETER": 20,
+        "INNER_DIAMETER": 5,
+        "THICKNESS": 15
+      }
+    },
+    {
+      "caseId": "washer-row-005",
+      "sourceRow": 5,
+      "proposedCaseKind": "NORMAL",
+      "proposedModelName": "W-OD25-ID20-T20",
+      "input": {
+        "OUTER_DIAMETER": 25,
+        "INNER_DIAMETER": 20,
+        "THICKNESS": 20
+      },
+      "expectedReadback": {
+        "OUTER_DIAMETER": 25,
+        "INNER_DIAMETER": 20,
+        "THICKNESS": 20
+      }
+    },
+    {
+      "caseId": "washer-row-006",
+      "sourceRow": 6,
+      "proposedCaseKind": "NORMAL",
+      "proposedModelName": "W-OD30-ID25-T25",
+      "input": {
+        "OUTER_DIAMETER": 30,
+        "INNER_DIAMETER": 25,
+        "THICKNESS": 25
+      },
+      "expectedReadback": {
+        "OUTER_DIAMETER": 30,
+        "INNER_DIAMETER": 25,
+        "THICKNESS": 25
+      }
+    },
+    {
+      "caseId": "washer-row-007",
+      "sourceRow": 7,
+      "proposedCaseKind": "NORMAL",
+      "proposedModelName": "W-OD35-ID30-T30",
+      "input": {
+        "OUTER_DIAMETER": 35,
+        "INNER_DIAMETER": 30,
+        "THICKNESS": 30
+      },
+      "expectedReadback": {
+        "OUTER_DIAMETER": 35,
+        "INNER_DIAMETER": 30,
+        "THICKNESS": 30
+      }
+    },
+    {
+      "caseId": "washer-row-008",
+      "sourceRow": 8,
+      "proposedCaseKind": "NORMAL",
+      "proposedModelName": "W-OD40-ID35-T35",
+      "input": {
+        "OUTER_DIAMETER": 40,
+        "INNER_DIAMETER": 35,
+        "THICKNESS": 35
+      },
+      "expectedReadback": {
+        "OUTER_DIAMETER": 40,
+        "INNER_DIAMETER": 35,
+        "THICKNESS": 35
+      }
+    },
+    {
+      "caseId": "washer-row-009",
+      "sourceRow": 9,
+      "proposedCaseKind": "NORMAL",
+      "proposedModelName": "W-OD45-ID40-T40",
+      "input": {
+        "OUTER_DIAMETER": 45,
+        "INNER_DIAMETER": 40,
+        "THICKNESS": 40
+      },
+      "expectedReadback": {
+        "OUTER_DIAMETER": 45,
+        "INNER_DIAMETER": 40,
+        "THICKNESS": 40
+      }
+    },
+    {
+      "caseId": "washer-row-010",
+      "sourceRow": 10,
+      "proposedCaseKind": "NORMAL",
+      "proposedModelName": "W-OD50-ID45-T45",
+      "input": {
+        "OUTER_DIAMETER": 50,
+        "INNER_DIAMETER": 45,
+        "THICKNESS": 45
+      },
+      "expectedReadback": {
+        "OUTER_DIAMETER": 50,
+        "INNER_DIAMETER": 45,
+        "THICKNESS": 45
+      }
+    },
+    {
+      "caseId": "washer-row-011",
+      "sourceRow": 11,
+      "proposedCaseKind": "NORMAL",
+      "proposedModelName": "W-OD55-ID50-T50",
+      "input": {
+        "OUTER_DIAMETER": 55,
+        "INNER_DIAMETER": 50,
+        "THICKNESS": 50
+      },
+      "expectedReadback": {
+        "OUTER_DIAMETER": 55,
+        "INNER_DIAMETER": 50,
+        "THICKNESS": 50
+      }
+    },
+    {
+      "caseId": "washer-row-012",
+      "sourceRow": 12,
+      "proposedCaseKind": "NORMAL",
+      "proposedModelName": "W-OD60-ID55-T55",
+      "input": {
+        "OUTER_DIAMETER": 60,
+        "INNER_DIAMETER": 55,
+        "THICKNESS": 55
+      },
+      "expectedReadback": {
+        "OUTER_DIAMETER": 60,
+        "INNER_DIAMETER": 55,
+        "THICKNESS": 55
+      }
+    },
+    {
+      "caseId": "washer-row-013",
+      "sourceRow": 13,
+      "proposedCaseKind": "NORMAL",
+      "proposedModelName": "W-OD65-ID60-T60",
+      "input": {
+        "OUTER_DIAMETER": 65,
+        "INNER_DIAMETER": 60,
+        "THICKNESS": 60
+      },
+      "expectedReadback": {
+        "OUTER_DIAMETER": 65,
+        "INNER_DIAMETER": 60,
+        "THICKNESS": 60
+      }
+    },
+    {
+      "caseId": "washer-row-014",
+      "sourceRow": 14,
+      "proposedCaseKind": "NORMAL",
+      "proposedModelName": "W-OD70-ID65-T65",
+      "input": {
+        "OUTER_DIAMETER": 70,
+        "INNER_DIAMETER": 65,
+        "THICKNESS": 65
+      },
+      "expectedReadback": {
+        "OUTER_DIAMETER": 70,
+        "INNER_DIAMETER": 65,
+        "THICKNESS": 65
+      }
+    },
+    {
+      "caseId": "washer-row-015",
+      "sourceRow": 15,
+      "proposedCaseKind": "NORMAL",
+      "proposedModelName": "W-OD75-ID70-T70",
+      "input": {
+        "OUTER_DIAMETER": 75,
+        "INNER_DIAMETER": 70,
+        "THICKNESS": 70
+      },
+      "expectedReadback": {
+        "OUTER_DIAMETER": 75,
+        "INNER_DIAMETER": 70,
+        "THICKNESS": 70
+      }
+    },
+    {
+      "caseId": "washer-row-016",
+      "sourceRow": 16,
+      "proposedCaseKind": "NORMAL",
+      "proposedModelName": "W-OD80-ID75-T75",
+      "input": {
+        "OUTER_DIAMETER": 80,
+        "INNER_DIAMETER": 75,
+        "THICKNESS": 75
+      },
+      "expectedReadback": {
+        "OUTER_DIAMETER": 80,
+        "INNER_DIAMETER": 75,
+        "THICKNESS": 75
+      }
+    },
+    {
+      "caseId": "washer-row-017",
+      "sourceRow": 17,
+      "proposedCaseKind": "NORMAL",
+      "proposedModelName": "W-OD85-ID80-T80",
+      "input": {
+        "OUTER_DIAMETER": 85,
+        "INNER_DIAMETER": 80,
+        "THICKNESS": 80
+      },
+      "expectedReadback": {
+        "OUTER_DIAMETER": 85,
+        "INNER_DIAMETER": 80,
+        "THICKNESS": 80
+      }
+    },
+    {
+      "caseId": "washer-row-018",
+      "sourceRow": 18,
+      "proposedCaseKind": "NORMAL",
+      "proposedModelName": "W-OD90-ID85-T85",
+      "input": {
+        "OUTER_DIAMETER": 90,
+        "INNER_DIAMETER": 85,
+        "THICKNESS": 85
+      },
+      "expectedReadback": {
+        "OUTER_DIAMETER": 90,
+        "INNER_DIAMETER": 85,
+        "THICKNESS": 85
+      }
+    },
+    {
+      "caseId": "washer-row-019",
+      "sourceRow": 19,
+      "proposedCaseKind": "NORMAL",
+      "proposedModelName": "W-OD95-ID90-T90",
+      "input": {
+        "OUTER_DIAMETER": 95,
+        "INNER_DIAMETER": 90,
+        "THICKNESS": 90
+      },
+      "expectedReadback": {
+        "OUTER_DIAMETER": 95,
+        "INNER_DIAMETER": 90,
+        "THICKNESS": 90
+      }
+    },
+    {
+      "caseId": "washer-row-020",
+      "sourceRow": 20,
+      "proposedCaseKind": "NORMAL",
+      "proposedModelName": "W-OD100-ID95-T95",
+      "input": {
+        "OUTER_DIAMETER": 100,
+        "INNER_DIAMETER": 95,
+        "THICKNESS": 95
+      },
+      "expectedReadback": {
+        "OUTER_DIAMETER": 100,
+        "INNER_DIAMETER": 95,
+        "THICKNESS": 95
+      }
+    },
+    {
+      "caseId": "washer-row-021",
+      "sourceRow": 21,
+      "proposedCaseKind": "NORMAL",
+      "proposedModelName": "W-OD105-ID100-T100",
+      "input": {
+        "OUTER_DIAMETER": 105,
+        "INNER_DIAMETER": 100,
+        "THICKNESS": 100
+      },
+      "expectedReadback": {
+        "OUTER_DIAMETER": 105,
+        "INNER_DIAMETER": 100,
+        "THICKNESS": 100
+      }
+    },
+    {
+      "caseId": "washer-row-022",
+      "sourceRow": 22,
+      "proposedCaseKind": "NORMAL",
+      "proposedModelName": "W-OD110-ID105-T105",
+      "input": {
+        "OUTER_DIAMETER": 110,
+        "INNER_DIAMETER": 105,
+        "THICKNESS": 105
+      },
+      "expectedReadback": {
+        "OUTER_DIAMETER": 110,
+        "INNER_DIAMETER": 105,
+        "THICKNESS": 105
+      }
+    },
+    {
+      "caseId": "washer-row-023",
+      "sourceRow": 23,
+      "proposedCaseKind": "NORMAL",
+      "proposedModelName": "W-OD115-ID110-T110",
+      "input": {
+        "OUTER_DIAMETER": 115,
+        "INNER_DIAMETER": 110,
+        "THICKNESS": 110
+      },
+      "expectedReadback": {
+        "OUTER_DIAMETER": 115,
+        "INNER_DIAMETER": 110,
+        "THICKNESS": 110
+      }
+    },
+    {
+      "caseId": "washer-row-024",
+      "sourceRow": 24,
+      "proposedCaseKind": "NORMAL",
+      "proposedModelName": "W-OD120-ID115-T115",
+      "input": {
+        "OUTER_DIAMETER": 120,
+        "INNER_DIAMETER": 115,
+        "THICKNESS": 115
+      },
+      "expectedReadback": {
+        "OUTER_DIAMETER": 120,
+        "INNER_DIAMETER": 115,
+        "THICKNESS": 115
+      }
+    },
+    {
+      "caseId": "washer-row-025",
+      "sourceRow": 25,
+      "proposedCaseKind": "NORMAL",
+      "proposedModelName": "W-OD125-ID120-T120",
+      "input": {
+        "OUTER_DIAMETER": 125,
+        "INNER_DIAMETER": 120,
+        "THICKNESS": 120
+      },
+      "expectedReadback": {
+        "OUTER_DIAMETER": 125,
+        "INNER_DIAMETER": 120,
+        "THICKNESS": 120
+      }
+    },
+    {
+      "caseId": "washer-row-026",
+      "sourceRow": 26,
+      "proposedCaseKind": "NORMAL",
+      "proposedModelName": "W-OD130-ID125-T125",
+      "input": {
+        "OUTER_DIAMETER": 130,
+        "INNER_DIAMETER": 125,
+        "THICKNESS": 125
+      },
+      "expectedReadback": {
+        "OUTER_DIAMETER": 130,
+        "INNER_DIAMETER": 125,
+        "THICKNESS": 125
+      }
+    },
+    {
+      "caseId": "washer-row-027",
+      "sourceRow": 27,
+      "proposedCaseKind": "NORMAL",
+      "proposedModelName": "W-OD135-ID130-T130",
+      "input": {
+        "OUTER_DIAMETER": 135,
+        "INNER_DIAMETER": 130,
+        "THICKNESS": 130
+      },
+      "expectedReadback": {
+        "OUTER_DIAMETER": 135,
+        "INNER_DIAMETER": 130,
+        "THICKNESS": 130
+      }
+    },
+    {
+      "caseId": "washer-row-028",
+      "sourceRow": 28,
+      "proposedCaseKind": "NORMAL",
+      "proposedModelName": "W-OD140-ID135-T135",
+      "input": {
+        "OUTER_DIAMETER": 140,
+        "INNER_DIAMETER": 135,
+        "THICKNESS": 135
+      },
+      "expectedReadback": {
+        "OUTER_DIAMETER": 140,
+        "INNER_DIAMETER": 135,
+        "THICKNESS": 135
+      }
+    },
+    {
+      "caseId": "washer-row-029",
+      "sourceRow": 29,
+      "proposedCaseKind": "NORMAL",
+      "proposedModelName": "W-OD145-ID140-T140",
+      "input": {
+        "OUTER_DIAMETER": 145,
+        "INNER_DIAMETER": 140,
+        "THICKNESS": 140
+      },
+      "expectedReadback": {
+        "OUTER_DIAMETER": 145,
+        "INNER_DIAMETER": 140,
+        "THICKNESS": 140
+      }
+    },
+    {
+      "caseId": "washer-row-030",
+      "sourceRow": 30,
+      "proposedCaseKind": "BOUNDARY",
+      "proposedModelName": "W-OD150-ID145-T145",
+      "input": {
+        "OUTER_DIAMETER": 150,
+        "INNER_DIAMETER": 145,
+        "THICKNESS": 145
+      },
+      "expectedReadback": {
+        "OUTER_DIAMETER": 150,
+        "INNER_DIAMETER": 145,
+        "THICKNESS": 145
+      }
+    }
+  ],
+  "businessApproval": {
+    "status": "APPROVED",
+    "approvedBy": "business-owner",
+    "approvedAt": "2026-07-25T11:34:41+08:00",
+    "confirmedDecisions": [
+      "表内数值单位全部为 mm",
+      "高度等同于验收参数 THICKNESS",
+      "型号命名规则采用 proposedPattern",
+      "首尾行作为边界值",
+      "回读容差统一为 0.001 mm"
+    ],
+    "pendingDiscovery": [
+      "SolidWorks 配置名称",
+      "方程式或全局变量原始名称"
+    ]
+  }
+}

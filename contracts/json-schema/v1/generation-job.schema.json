@@ -1,0 +1,138 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.linkfab.local/v1/generation-job.schema.json",
+  "title": "GenerationJob v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "jobId",
+    "tenantId",
+    "requestedByUserId",
+    "taskSnapshotId",
+    "productRevisionId",
+    "ruleRevisionId",
+    "cadBindingRevisionId",
+    "parameterFingerprint",
+    "visibility",
+    "model",
+    "resolvedParameters",
+    "commands",
+    "requestedArtifacts",
+    "stage",
+    "status",
+    "attempt",
+    "createdAt"
+  ],
+  "properties": {
+    "schema": {
+      "const": "generation-job.v1"
+    },
+    "jobId": {
+      "$ref": "common.schema.json#/$defs/ResourceId"
+    },
+    "tenantId": {
+      "$ref": "common.schema.json#/$defs/ResourceId"
+    },
+    "requestedByUserId": {
+      "$ref": "common.schema.json#/$defs/ResourceId"
+    },
+    "taskSnapshotId": {
+      "$ref": "common.schema.json#/$defs/ResourceId"
+    },
+    "productRevisionId": {
+      "$ref": "common.schema.json#/$defs/ResourceId"
+    },
+    "ruleRevisionId": {
+      "$ref": "common.schema.json#/$defs/ResourceId"
+    },
+    "cadBindingRevisionId": {
+      "$ref": "common.schema.json#/$defs/ResourceId"
+    },
+    "parameterFingerprint": {
+      "$ref": "common.schema.json#/$defs/Sha256"
+    },
+    "visibility": {
+      "type": "string",
+      "enum": [
+        "PRIVATE",
+        "PUBLIC"
+      ]
+    },
+    "model": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "modelTemplateRevisionId",
+        "documentType",
+        "sourceChecksum",
+        "rootConfiguration",
+        "resolvedModelName"
+      ],
+      "properties": {
+        "modelTemplateRevisionId": {
+          "$ref": "common.schema.json#/$defs/ResourceId"
+        },
+        "documentType": {
+          "$ref": "common.schema.json#/$defs/DocumentType"
+        },
+        "sourceChecksum": {
+          "$ref": "common.schema.json#/$defs/Sha256"
+        },
+        "rootConfiguration": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 255
+        },
+        "resolvedModelName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 255
+        }
+      }
+    },
+    "resolvedParameters": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "common.schema.json#/$defs/ResolvedParameter"
+      }
+    },
+    "commands": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "common.schema.json#/$defs/AllowlistedCommand"
+      }
+    },
+    "requestedArtifacts": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "common.schema.json#/$defs/ArtifactRequest"
+      }
+    },
+    "stage": {
+      "$ref": "common.schema.json#/$defs/JobStage"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "QUEUED",
+        "RUNNING",
+        "SUCCEEDED",
+        "FAILED",
+        "CANCELLED"
+      ]
+    },
+    "attempt": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "createdAt": {
+      "type": "string",
+      "format": "date-time"
+    }
+  }
+}

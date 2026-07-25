@@ -1,0 +1,158 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.linkfab.local/v1/rule-revision.schema.json",
+  "title": "RuleRevision v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "tenantId",
+    "ruleRevisionId",
+    "productRevisionId",
+    "languageVersion",
+    "status",
+    "ast",
+    "sourceText",
+    "validation",
+    "createdAt"
+  ],
+  "properties": {
+    "schema": {
+      "const": "rule-revision.v1"
+    },
+    "tenantId": {
+      "$ref": "common.schema.json#/$defs/ResourceId"
+    },
+    "ruleRevisionId": {
+      "$ref": "common.schema.json#/$defs/ResourceId"
+    },
+    "productRevisionId": {
+      "$ref": "common.schema.json#/$defs/ResourceId"
+    },
+    "languageVersion": {
+      "$ref": "common.schema.json#/$defs/SemVer"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "DRAFT",
+        "VALIDATED",
+        "PUBLISHED",
+        "RETIRED"
+      ]
+    },
+    "ast": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "astSchema",
+        "rootNodeId",
+        "nodes"
+      ],
+      "properties": {
+        "astSchema": {
+          "const": "linkfab-rule-ast.v1"
+        },
+        "rootNodeId": {
+          "$ref": "common.schema.json#/$defs/ResourceId"
+        },
+        "nodes": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "nodeId",
+              "nodeType",
+              "dependencies"
+            ],
+            "properties": {
+              "nodeId": {
+                "$ref": "common.schema.json#/$defs/ResourceId"
+              },
+              "nodeType": {
+                "type": "string",
+                "enum": [
+                  "PROGRAM",
+                  "INPUT",
+                  "DERIVE",
+                  "ASSERT",
+                  "LOOKUP",
+                  "MODEL_NAME"
+                ]
+              },
+              "outputParameterId": {
+                "$ref": "common.schema.json#/$defs/ResourceId"
+              },
+              "dependencies": {
+                "type": "array",
+                "uniqueItems": true,
+                "items": {
+                  "$ref": "common.schema.json#/$defs/ResourceId"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "sourceText": {
+      "type": "string",
+      "maxLength": 65535
+    },
+    "blockDocument": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "format",
+        "checksum"
+      ],
+      "properties": {
+        "format": {
+          "const": "linkfab-blocks.v1"
+        },
+        "checksum": {
+          "$ref": "common.schema.json#/$defs/Sha256"
+        }
+      }
+    },
+    "validation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "errors",
+        "warnings"
+      ],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "NOT_RUN",
+            "VALID",
+            "INVALID"
+          ]
+        },
+        "errors": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "maxLength": 4096
+          }
+        },
+        "warnings": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "maxLength": 4096
+          }
+        }
+      }
+    },
+    "createdAt": {
+      "type": "string",
+      "format": "date-time"
+    }
+  }
+}

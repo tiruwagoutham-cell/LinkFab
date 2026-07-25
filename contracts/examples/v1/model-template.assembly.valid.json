@@ -1,0 +1,66 @@
+{
+  "schema": "model-template.v1",
+  "tenantId": "tenant-001",
+  "modelTemplateId": "washer-assembly-template",
+  "modelTemplateRevisionId": "washer-assembly-template-rev-001",
+  "documentType": "ASSEMBLY",
+  "originalFileName": "washer-assembly.SLDASM",
+  "sourceObjectKey": "private/templates/washer-assembly/rev-001/pack-and-go.zip",
+  "sourceChecksum": "sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+  "solidWorksMajorVersion": 2025,
+  "rootConfiguration": "Default",
+  "dependencies": [
+    {
+      "relativePath": "subassemblies/fixture.SLDASM",
+      "checksum": "sha256:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "documentType": "ASSEMBLY"
+    },
+    {
+      "relativePath": "parts/washer.SLDPRT",
+      "checksum": "sha256:dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "documentType": "PART"
+    }
+  ],
+  "components": [
+    {
+      "instancePath": "washer-assembly-1/fixture-1",
+      "displayName": "fixture-1",
+      "documentType": "ASSEMBLY",
+      "referencedConfiguration": "Default",
+      "suppressionState": "RESOLVED",
+      "isLightweight": false,
+      "isVirtual": false,
+      "sharedSourceIdentity": {
+        "sourceRelativePath": "subassemblies/fixture.SLDASM",
+        "referencedConfiguration": "Default"
+      }
+    },
+    {
+      "instancePath": "washer-assembly-1/fixture-1/washer-1",
+      "displayName": "washer-1",
+      "documentType": "PART",
+      "referencedConfiguration": "Default",
+      "suppressionState": "RESOLVED",
+      "isLightweight": false,
+      "isVirtual": false,
+      "sharedSourceIdentity": {
+        "sourceRelativePath": "parts/washer.SLDPRT",
+        "referencedConfiguration": "Default"
+      }
+    },
+    {
+      "instancePath": "washer-assembly-1/fixture-1/washer-2",
+      "displayName": "washer-2",
+      "documentType": "PART",
+      "referencedConfiguration": "Default",
+      "suppressionState": "LIGHTWEIGHT",
+      "isLightweight": true,
+      "isVirtual": false,
+      "sharedSourceIdentity": {
+        "sourceRelativePath": "parts/washer.SLDPRT",
+        "referencedConfiguration": "Default"
+      }
+    }
+  ],
+  "createdAt": "2026-07-25T02:30:00Z"
+}

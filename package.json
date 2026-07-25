@@ -1,0 +1,31 @@
+{
+  "name": "linkfab",
+  "version": "0.0.0",
+  "private": true,
+  "description": "LinkFab repository verification entrypoint",
+  "workspaces": [
+    "apps/web"
+  ],
+  "scripts": {
+    "test": "node --test tests/baseline/repository-baseline.test.mjs tests/preflight/preflight-core.test.mjs tests/contract/json-schema-contracts.test.mjs tests/acceptance/washer-acceptance.test.mjs tests/acceptance/washer-model-matrix.test.mjs tests/acceptance/washer-binding-discovery.test.mjs tests/acceptance/washer-com-spike-evidence.test.mjs tests/acceptance/assembly-acceptance.test.mjs tests/acceptance/assembly-com-discovery-evidence.test.mjs tests/acceptance/assembly-com-spike-plan.test.mjs tests/acceptance/assembly-com-spike-evidence.test.mjs apps/web/tests/baseline.test.mjs",
+    "lint": "node --check scripts/verify.mjs && node --check scripts/check-format.mjs && node --check scripts/preflight-core.mjs && node --check scripts/preflight.mjs && node --check scripts/washer-acceptance-core.mjs && node --check scripts/washer-acceptance.mjs && node --check scripts/build-washer-acceptance.mjs && node --check scripts/run-washer-com-spike.mjs && node --check scripts/assembly-acceptance-core.mjs && node --check scripts/assembly-acceptance.mjs && node --check scripts/run-assembly-discovery.mjs && node --check scripts/run-assembly-com-spike.mjs && node --check tests/baseline/repository-baseline.test.mjs && node --check tests/preflight/preflight-core.test.mjs && node --check tests/contract/json-schema-contracts.test.mjs && node --check tests/acceptance/washer-acceptance.test.mjs && node --check tests/acceptance/washer-model-matrix.test.mjs && node --check tests/acceptance/washer-binding-discovery.test.mjs && node --check tests/acceptance/washer-com-spike-evidence.test.mjs && node --check tests/acceptance/assembly-acceptance.test.mjs && node --check tests/acceptance/assembly-com-discovery-evidence.test.mjs && node --check tests/acceptance/assembly-com-spike-plan.test.mjs && node --check tests/acceptance/assembly-com-spike-evidence.test.mjs && node --check apps/web/src/project-baseline.mjs && node --check apps/web/tests/baseline.test.mjs",
+    "format:check": "node scripts/check-format.mjs",
+    "build:dotnet": "dotnet restore LinkFab.sln --configfile NuGet.Config && dotnet build LinkFab.sln --configuration Release --nologo --no-restore",
+    "preflight": "node scripts/preflight.mjs --json",
+    "washer:build": "node scripts/build-washer-acceptance.mjs",
+    "washer:validate": "node scripts/washer-acceptance.mjs validate",
+    "washer:compare": "node scripts/washer-acceptance.mjs compare",
+    "washer:com-spike": "node scripts/run-washer-com-spike.mjs",
+    "assembly:validate": "node scripts/assembly-acceptance.mjs validate",
+    "assembly:com-discover": "node scripts/run-assembly-discovery.mjs",
+    "assembly:com-spike": "node scripts/run-assembly-com-spike.mjs",
+    "verify": "node scripts/verify.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "ajv": "8.20.0",
+    "ajv-formats": "3.0.1"
+  }
+}

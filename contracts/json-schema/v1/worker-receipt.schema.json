@@ -1,0 +1,205 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.linkfab.local/v1/worker-receipt.schema.json",
+  "title": "WorkerReceipt v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "receiptId",
+    "jobId",
+    "tenantId",
+    "productRevisionId",
+    "taskSnapshotId",
+    "status",
+    "finalStage",
+    "resolvedModelName",
+    "environment",
+    "source",
+    "resolvedDocument",
+    "writes",
+    "rebuild",
+    "artifacts",
+    "warnings",
+    "errors",
+    "startedAt",
+    "completedAt"
+  ],
+  "properties": {
+    "schema": {
+      "const": "worker-receipt.v1"
+    },
+    "receiptId": {
+      "$ref": "common.schema.json#/$defs/ResourceId"
+    },
+    "jobId": {
+      "$ref": "common.schema.json#/$defs/ResourceId"
+    },
+    "tenantId": {
+      "$ref": "common.schema.json#/$defs/ResourceId"
+    },
+    "productRevisionId": {
+      "$ref": "common.schema.json#/$defs/ResourceId"
+    },
+    "taskSnapshotId": {
+      "$ref": "common.schema.json#/$defs/ResourceId"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "SUCCEEDED",
+        "PARTIAL",
+        "FAILED"
+      ]
+    },
+    "finalStage": {
+      "$ref": "common.schema.json#/$defs/JobStage"
+    },
+    "resolvedModelName": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 255
+    },
+    "environment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "workerVersion",
+        "solidWorksVersion",
+        "runnerArchitecture"
+      ],
+      "properties": {
+        "workerVersion": {
+          "$ref": "common.schema.json#/$defs/SemVer"
+        },
+        "solidWorksVersion": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128
+        },
+        "converterVersion": {
+          "oneOf": [
+            {
+              "$ref": "common.schema.json#/$defs/SemVer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "runnerArchitecture": {
+          "const": "win-x64"
+        }
+      }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "modelTemplateRevisionId",
+        "sourceChecksum",
+        "parameterFingerprint"
+      ],
+      "properties": {
+        "modelTemplateRevisionId": {
+          "$ref": "common.schema.json#/$defs/ResourceId"
+        },
+        "sourceChecksum": {
+          "$ref": "common.schema.json#/$defs/Sha256"
+        },
+        "dependencyPackageChecksum": {
+          "$ref": "common.schema.json#/$defs/Sha256"
+        },
+        "parameterFingerprint": {
+          "$ref": "common.schema.json#/$defs/Sha256"
+        }
+      }
+    },
+    "resolvedDocument": {
+      "$ref": "common.schema.json#/$defs/ResolvedDocument"
+    },
+    "writes": {
+      "type": "array",
+      "items": {
+        "$ref": "common.schema.json#/$defs/WriteResult"
+      }
+    },
+    "rebuild": {
+      "$ref": "common.schema.json#/$defs/RebuildResult"
+    },
+    "artifacts": {
+      "type": "array",
+      "items": {
+        "$ref": "artifact.schema.json"
+      }
+    },
+    "warnings": {
+      "type": "array",
+      "items": {
+        "$ref": "common.schema.json#/$defs/ReceiptWarning"
+      }
+    },
+    "errors": {
+      "type": "array",
+      "items": {
+        "$ref": "common.schema.json#/$defs/ReceiptError"
+      }
+    },
+    "startedAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "completedAt": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "SUCCEEDED"
+          }
+        },
+        "required": [
+          "status"
+        ]
+      },
+      "then": {
+        "properties": {
+          "finalStage": {
+            "const": "COMPLETE"
+          },
+          "errors": {
+            "type": "array",
+            "maxItems": 0
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "FAILED"
+          }
+        },
+        "required": [
+          "status"
+        ]
+      },
+      "then": {
+        "properties": {
+          "finalStage": {
+            "const": "FAILED"
+          },
+          "errors": {
+            "type": "array",
+            "minItems": 1
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "schema": "generation-job.v1",
+  "jobId": "job-assembly-001",
+  "tenantId": "tenant-001",
+  "requestedByUserId": "user-001",
+  "taskSnapshotId": "snapshot-assembly-001",
+  "productRevisionId": "washer-assembly-product-rev-001",
+  "ruleRevisionId": "washer-assembly-rule-rev-001",
+  "cadBindingRevisionId": "washer-assembly-binding-rev-001",
+  "parameterFingerprint": "sha256:2222222222222222222222222222222222222222222222222222222222222222",
+  "visibility": "PRIVATE",
+  "model": {
+    "modelTemplateRevisionId": "washer-assembly-template-rev-001",
+    "documentType": "ASSEMBLY",
+    "sourceChecksum": "sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "rootConfiguration": "Default",
+    "resolvedModelName": "WA-10-20-1"
+  },
+  "resolvedParameters": [
+    {
+      "parameterId": "washer-inner-diameter",
+      "value": 10,
+      "unit": "mm",
+      "source": "CUSTOMER_INPUT"
+    }
+  ],
+  "commands": [
+    {
+      "commandId": "cmd-assembly-inner-diameter",
+      "type": "SET_COMPONENT_EQUATION",
+      "target": {
+        "targetKind": "SHARED_COMPONENT_MODEL",
+        "fieldKind": "EQUATION",
+        "sourceIdentity": {
+          "sourceRelativePath": "parts/washer.SLDPRT",
+          "referencedConfiguration": "Default"
+        },
+        "equationName": "D_INNER"
+      },
+      "value": 10,
+      "unit": "mm"
+    },
+    {
+      "commandId": "cmd-assembly-rebuild",
+      "type": "REBUILD",
+      "target": {
+        "targetKind": "ROOT_DOCUMENT",
+        "configuration": "Default"
+      }
+    },
+    {
+      "commandId": "cmd-assembly-bom",
+      "type": "EXPORT_BOM",
+      "target": {
+        "targetKind": "ROOT_DOCUMENT",
+        "configuration": "Default"
+      },
+      "outputFileName": "WA-10-20-1.bom.json"
+    },
+    {
+      "commandId": "cmd-assembly-step",
+      "type": "EXPORT_STEP",
+      "target": {
+        "targetKind": "ROOT_DOCUMENT",
+        "configuration": "Default"
+      },
+      "outputFileName": "WA-10-20-1.step"
+    }
+  ],
+  "requestedArtifacts": [
+    {
+      "type": "STEP",
+      "required": true
+    },
+    {
+      "type": "BOM_JSON",
+      "required": true
+    },
+    {
+      "type": "RECEIPT_JSON",
+      "required": true
+    }
+  ],
+  "stage": "QUEUED",
+  "status": "QUEUED",
+  "attempt": 1,
+  "createdAt": "2026-07-25T02:30:00Z"
+}

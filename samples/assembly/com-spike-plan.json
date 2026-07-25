@@ -1,0 +1,47 @@
+{
+  "schema": "linkfab-assembly-com-spike-plan.v1",
+  "workPackage": "LF-P0-007",
+  "acceptancePackageId": "desk-assembly-acceptance-001",
+  "modelMatrixRelativePath": "samples/assembly/model-matrix.json",
+  "representativeSelection": "FIRST_MIDDLE_LAST",
+  "attemptsPerCase": 2,
+  "readbackToleranceMm": 0.001,
+  "artifactNamePattern": "desk-L{L}-W{W}-H{H}",
+  "bindings": [
+    {
+      "parameterCode": "L",
+      "scope": "ROOT_ASSEMBLY",
+      "sourceRelativePath": "desk.SLDASM",
+      "referencedConfiguration": "默认",
+      "equationName": "\"L\""
+    },
+    {
+      "parameterCode": "W",
+      "scope": "ROOT_ASSEMBLY",
+      "sourceRelativePath": "desk.SLDASM",
+      "referencedConfiguration": "默认",
+      "equationName": "\"W\""
+    },
+    {
+      "parameterCode": "H",
+      "scope": "ROOT_ASSEMBLY",
+      "sourceRelativePath": "desk.SLDASM",
+      "referencedConfiguration": "默认",
+      "equationName": "\"H\""
+    },
+    {
+      "parameterCode": "L",
+      "scope": "SHARED_SOURCE",
+      "sourceRelativePath": "wood.SLDPRT",
+      "referencedConfiguration": "默认",
+      "equationName": "\"L\""
+    },
+    {
+      "parameterCode": "W",
+      "scope": "SHARED_SOURCE",
+      "sourceRelativePath": "wood.SLDPRT",
+      "referencedConfiguration": "默认",
+      "equationName": "\"W\""
+    }
+  ]
+}

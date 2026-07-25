@@ -1,0 +1,78 @@
+{
+  "schema": "linkfab-washer-intake-status.v1",
+  "workPackage": "LF-P0-005",
+  "status": "COM_SPIKE_PASSED",
+  "checkedDate": "2026-07-25",
+  "requiredInputs": [
+    {
+      "id": "source-part",
+      "name": "真实垫圈 SolidWorks 基模",
+      "status": "VERIFIED_SNAPSHOT",
+      "acceptedFormats": [
+        ".SLDPRT"
+      ],
+      "sourcePath": "../../垫圈.SLDPRT",
+      "targetPath": "private/washer.SLDPRT",
+      "checksumStatus": "VERIFIED",
+      "sourceChecksum": "sha256:f996e98c9be8d9727af70a98ece921815bf10d2ec77c6e6e2e5872cfd81b27d6"
+    },
+    {
+      "id": "standard-model-table",
+      "name": "20–50 个标准型号参数表",
+      "status": "INGESTED_AND_CONFIRMED",
+      "sourcePath": "../../20-50型号表.xlsx",
+      "sourceChecksum": "sha256:09ee6bf1156b154fb2fc8a9359f411c862cf9952e35ecf979f72f31ed0a73d8b",
+      "sourceSheet": "Sheet1!A1:C30",
+      "modelCount": 29,
+      "matrixPath": "model-matrix.json",
+      "requiredColumns": [
+        "型号名",
+        "内径(mm)",
+        "外径(mm)",
+        "厚度(mm)",
+        "正常值或边界值"
+      ]
+    },
+    {
+      "id": "equation-inventory",
+      "name": "方程式与全局变量说明",
+      "status": "DISCOVERED_AND_BOUND",
+      "evidencePath": "binding-discovery.json",
+      "configuration": "默认",
+      "parameterBindings": {
+        "INNER_DIAMETER": "\"内径\"",
+        "OUTER_DIAMETER": "\"外径\"",
+        "THICKNESS": "\"高度\""
+      },
+      "requiredColumns": [
+        "网页参数",
+        "SolidWorks 原始名称",
+        "方程式或全局变量",
+        "配置",
+        "单位"
+      ]
+    },
+    {
+      "id": "dimension-approval",
+      "name": "关键尺寸、容差、命名规则和业务签认",
+      "status": "CONFIRMED",
+      "readbackToleranceMm": 0.001,
+      "namingPattern": "W-OD{OUTER_DIAMETER}-ID{INNER_DIAMETER}-T{THICKNESS}",
+      "requiredColumns": [
+        "关键尺寸",
+        "期望值",
+        "容差",
+        "型号命名规则",
+        "验收人"
+      ]
+    }
+  ],
+  "knownEnvironment": {
+    "solidWorksVersion": "33.5.0.0053",
+    "documentType": "PART",
+    "runnerArchitecture": "win-x64",
+    "apartmentState": "STA",
+    "comSpikeStatus": "PASSED",
+    "comSpikeEvidencePath": "com-spike-evidence.json"
+  }
+}
